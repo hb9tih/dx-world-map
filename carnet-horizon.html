@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<noscript><meta http-equiv="refresh" content="90"></noscript>
+<title>Mon carnet Horizon Log · HB9TIH</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#172d40;background:white;font:16px/1.45 "Segoe UI",Arial,sans-serif}main{max-width:850px;margin:auto;padding:clamp(6px,1.6vw,18px)}h1{font-size:clamp(19px,3.5vw,28px);letter-spacing:-.025em;margin:0}p{margin:2px 0 12px;color:#465b6d}img{width:100%;height:auto;display:block}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:6px 8px;white-space:nowrap}th{background:#18364c;color:white;position:sticky;top:0}tbody tr:nth-child(even){background:#f1f6f8}td:first-child{color:#076862;font-weight:650}#contacts{overflow:auto}[hidden]{display:none}@media(max-width:470px){td,th{padding:5px 3px;font-size:13px}}
+</style>
+</head>
+<body><main>
+<header><h1>Mon carnet Horizon Log</h1><p>HB9TIH · 50 derniers QSO · Heures UTC</p></header>
+<div id="contacts">
+<img id="image" src="https://raw.githubusercontent.com/hb9tih/dx-world-map/horizon-carnet-live/qso.svg" alt="Tableau des derniers contacts de HB9TIH, avec l’indicatif, la date, l’heure UTC, la bande et le mode">
+<table id="liste" hidden aria-label="Derniers QSO de HB9TIH"><thead><tr><th scope="col">Indicatif</th><th scope="col">Date UTC</th><th scope="col">Heure UTC</th><th scope="col">Bande</th><th scope="col">Mode</th></tr></thead><tbody></tbody></table>
+</div></main>
+<script>
+const source = 'https://raw.githubusercontent.com/hb9tih/dx-world-map/horizon-carnet-live/qso.json';
+const liste = document.getElementById('liste');
+async function actualiser() {
+  if (document.hidden) return;
+  try {
+    const response = await fetch(source + '?minute=' + Math.floor(Date.now()/60000), {cache:'no-store', credentials:'omit'});
+    if (!response.ok) return;
+    const log = await response.json();
+    if (log.station !== 'HB9TIH' || !Array.isArray(log.rows) || log.rows.length > 50) return;
+    const body = document.createElement('tbody');
+    for (const row of log.rows) {
+      if (!Array.isArray(row) || row.length !== 5 || row.some(v => typeof v !== 'string')) return;
+      const tr = body.insertRow();
+      for (const value of row) tr.insertCell().textContent = value;
+    }
+    liste.tBodies[0].replaceWith(body);
+    liste.hidden = false;
+    document.getElementById('image').hidden = true;
+  } catch { /* Keep displaying the last successful table or the public image. */ }
+}
+actualiser();
+setInterval(actualiser, 60000);
+document.addEventListener('visibilitychange', actualiser);
+</script></body></html>
