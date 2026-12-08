@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1536" viewBox="0 0 720 1536" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1536" viewBox="0 0 720 1536" role="img" aria-labelledby="title" aria-describedby="details">
 <title id="title">Derniers QSO de HB9TIH dans Horizon Log</title>
+<desc id="details">50 contacts, par date UTC décroissante. Colonnes : indicatif, date UTC, heure UTC, bande et mode.</desc>
 <style>text{font:15px Arial,sans-serif;fill:#152b40}.head{font-weight:bold;fill:white}.call{font-weight:bold;fill:#076862}</style>
 <rect width="720" height="36" fill="#18364c"/>
 <text x="14" y="24" class="head">Indicatif</text>
