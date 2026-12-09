@@ -6,13 +6,44 @@
 <noscript><meta http-equiv="refresh" content="90"></noscript>
 <title>Mon carnet Horizon Log · HB9TIH</title>
 <style>
-*{box-sizing:border-box}body{margin:0;color:#172d40;background:white;font:16px/1.45 "Segoe UI",Arial,sans-serif}main{max-width:850px;margin:auto;padding:clamp(6px,1.6vw,18px)}h1{font-size:clamp(19px,3.5vw,28px);letter-spacing:-.025em;margin:0}p{margin:2px 0 12px;color:#465b6d}#image{width:100%;height:auto;display:block}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:6px 8px;white-space:nowrap}th{background:#18364c;color:white;position:sticky;top:0}tbody tr:nth-child(even){background:#f1f6f8}td:first-child{color:#076862;font-weight:650}.station{display:inline-flex;align-items:center;gap:7px}.flag-slot{width:24px;flex:none;display:inline-flex;align-items:center}.flag-slot img{display:block;width:24px;height:18px}#contacts{overflow:auto}#image[hidden],[hidden]{display:none}@media(max-width:470px){td,th{padding:5px 3px;font-size:13px}}
+*{box-sizing:border-box}
+body{margin:0;color:#172d40;background:#fff;font:clamp(17px,2vw,21px)/1.4 "Segoe UI",Arial,sans-serif}
+main{width:100%;padding:6px 4px}
+header{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 4px 10px}
+h1{font-size:clamp(22px,3.2vw,32px);line-height:1.15;margin:0}
+p{font-size:16px;margin:4px 0 0;color:#465b6d}
+.expand{display:inline-block;flex:none;padding:6px 12px;border:1px solid #076862;border-radius:6px;color:#075b55;font-size:16px;font-weight:650;text-decoration:none}
+.expand:hover,.expand:focus-visible{background:#e7f5f1}
+#grand-format:target .expand{display:none}
+#apercu,#image{display:block;width:100%;height:auto}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:6px clamp(4px,.8vw,14px);white-space:nowrap}
+th{background:#18364c;color:white;position:sticky;top:0}
+tbody tr:nth-child(even){background:#f1f6f8}
+td:first-child{color:#076862;font-weight:650}
+td:nth-last-child(-n+2){font-weight:650}
+.station{display:inline-flex;align-items:center;gap:6px}
+.flag-slot{width:24px;flex:none;display:inline-flex}
+.flag-slot img{width:24px;height:18px}
+#apercu[hidden],[hidden]{display:none}
+@media(max-width:720px){
+  body{font-size:clamp(15px,4.5vw,20px)}
+  header{align-items:flex-start;flex-wrap:wrap}
+  p,.expand{font-size:14px}
+  table,tbody{display:block}
+  thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  tbody tr{display:grid;grid-template-columns:22% 24% 32% 22%;padding:4px 0}
+  td{padding:3px 4px}
+  td:first-child{grid-column:span 2;white-space:normal;overflow-wrap:anywhere}
+  td:nth-child(6)::before{content:"RX "}
+  td:nth-child(7)::before{content:"TX "}
+}
 </style>
 </head>
-<body><main>
-<header><h1>Mon carnet Horizon Log</h1><p>HB9TIH · 50 derniers QSO · Heures UTC</p></header>
+<body><main id="grand-format">
+<header><div><h1>Mon carnet Horizon Log</h1><p>HB9TIH · 50 derniers QSO · Heures UTC</p></div><a class="expand" href="?vue=large#grand-format" target="_blank" rel="noopener">Ouvrir en grand ↗</a></header>
 <div id="contacts">
-<img id="image" src="https://raw.githubusercontent.com/hb9tih/dx-world-map/refs/heads/horizon-carnet-live/qso.svg" alt="Tableau des derniers contacts de HB9TIH, avec le drapeau DXCC, l’indicatif, la date, l’heure UTC, la bande, le mode, le rapport reçu et le rapport envoyé">
+<picture id="apercu"><source media="(max-width:720px)" srcset="https://raw.githubusercontent.com/hb9tih/dx-world-map/refs/heads/horizon-carnet-live/qso-compact.svg?vue=large"><img id="image" src="https://raw.githubusercontent.com/hb9tih/dx-world-map/refs/heads/horizon-carnet-live/qso.svg?vue=large" alt="Tableau des derniers contacts de HB9TIH, avec le drapeau DXCC, l’indicatif, la date, l’heure UTC, la bande, le mode, le rapport reçu et le rapport envoyé"></picture>
 <table id="liste" hidden aria-label="Derniers QSO de HB9TIH"><thead><tr><th scope="col">Indicatif</th><th scope="col">Date UTC</th><th scope="col">Heure UTC</th><th scope="col">Bande</th><th scope="col">Mode</th><th scope="col" title="Rapport reçu par HB9TIH">Rapport RX</th><th scope="col" title="Rapport envoyé par HB9TIH">Rapport TX</th></tr></thead><tbody></tbody></table>
 </div></main>
 <script>
@@ -51,7 +82,7 @@ async function actualiser() {
     }
     liste.tBodies[0].replaceWith(body);
     liste.hidden = false;
-    document.getElementById('image').hidden = true;
+    document.getElementById('apercu').hidden = true;
   } catch { /* Keep displaying the last successful table or the public image. */ }
 }
 actualiser();
