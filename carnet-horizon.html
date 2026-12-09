@@ -6,14 +6,14 @@
 <noscript><meta http-equiv="refresh" content="90"></noscript>
 <title>Mon carnet Horizon Log · HB9TIH</title>
 <style>
-*{box-sizing:border-box}body{margin:0;color:#172d40;background:white;font:16px/1.45 "Segoe UI",Arial,sans-serif}main{max-width:850px;margin:auto;padding:clamp(6px,1.6vw,18px)}h1{font-size:clamp(19px,3.5vw,28px);letter-spacing:-.025em;margin:0}p{margin:2px 0 12px;color:#465b6d}#image{width:100%;height:auto;display:block}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:6px 8px;white-space:nowrap}th{background:#18364c;color:white;position:sticky;top:0}tbody tr:nth-child(even){background:#f1f6f8}td:first-child{color:#076862;font-weight:650}.station{display:inline-flex;align-items:center;gap:7px}.flag-slot{width:24px;flex:none;display:inline-flex;align-items:center}.flag-slot img{display:block;width:24px;height:18px}#contacts{overflow:auto}[hidden]{display:none}@media(max-width:470px){td,th{padding:5px 3px;font-size:13px}}
+*{box-sizing:border-box}body{margin:0;color:#172d40;background:white;font:16px/1.45 "Segoe UI",Arial,sans-serif}main{max-width:850px;margin:auto;padding:clamp(6px,1.6vw,18px)}h1{font-size:clamp(19px,3.5vw,28px);letter-spacing:-.025em;margin:0}p{margin:2px 0 12px;color:#465b6d}#image{width:100%;height:auto;display:block}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:6px 8px;white-space:nowrap}th{background:#18364c;color:white;position:sticky;top:0}tbody tr:nth-child(even){background:#f1f6f8}td:first-child{color:#076862;font-weight:650}.station{display:inline-flex;align-items:center;gap:7px}.flag-slot{width:24px;flex:none;display:inline-flex;align-items:center}.flag-slot img{display:block;width:24px;height:18px}#contacts{overflow:auto}#image[hidden],[hidden]{display:none}@media(max-width:470px){td,th{padding:5px 3px;font-size:13px}}
 </style>
 </head>
 <body><main>
 <header><h1>Mon carnet Horizon Log</h1><p>HB9TIH · 50 derniers QSO · Heures UTC</p></header>
 <div id="contacts">
-<img id="image" src="https://raw.githubusercontent.com/hb9tih/dx-world-map/horizon-carnet-live/qso.svg" alt="Tableau des derniers contacts de HB9TIH, avec le drapeau DXCC, l’indicatif, la date, l’heure UTC, la bande et le mode">
-<table id="liste" hidden aria-label="Derniers QSO de HB9TIH"><thead><tr><th scope="col">Indicatif</th><th scope="col">Date UTC</th><th scope="col">Heure UTC</th><th scope="col">Bande</th><th scope="col">Mode</th></tr></thead><tbody></tbody></table>
+<img id="image" src="https://raw.githubusercontent.com/hb9tih/dx-world-map/horizon-carnet-live/qso.svg" alt="Tableau des derniers contacts de HB9TIH, avec le drapeau DXCC, l’indicatif, la date, l’heure UTC, la bande, le mode, le rapport reçu et le rapport envoyé">
+<table id="liste" hidden aria-label="Derniers QSO de HB9TIH"><thead><tr><th scope="col">Indicatif</th><th scope="col">Date UTC</th><th scope="col">Heure UTC</th><th scope="col">Bande</th><th scope="col">Mode</th><th scope="col" title="Rapport reçu par HB9TIH">Rapport RX</th><th scope="col" title="Rapport envoyé par HB9TIH">Rapport TX</th></tr></thead><tbody></tbody></table>
 </div></main>
 <script>
 const source = 'https://raw.githubusercontent.com/hb9tih/dx-world-map/horizon-carnet-live/qso.json';
@@ -44,6 +44,9 @@ async function actualiser() {
       station.append(slot, row[0]);
       tr.insertCell().append(station);
       for (const value of row.slice(1)) tr.insertCell().textContent = value;
+      const reports = log.reports?.[i];
+      tr.insertCell().textContent = reports?.rx || '—';
+      tr.insertCell().textContent = reports?.tx || '—';
     }
     liste.tBodies[0].replaceWith(body);
     liste.hidden = false;
