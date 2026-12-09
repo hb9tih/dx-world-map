@@ -9,303 +9,303 @@
 <text x="509" y="24" class="head">Bande</text>
 <text x="620" y="24" class="head">Mode</text>
 <rect x="0" y="36" width="720" height="30" fill="#fff"/>
-<text x="14" y="57" class="call">N5LPT</text>
+<text x="14" y="57" class="call">JA5XAE</text>
 <text x="189" y="57">09/12/2026</text>
-<text x="362" y="57">16:03</text>
-<text x="509" y="57">15m</text>
+<text x="362" y="57">20:31</text>
+<text x="509" y="57">40m</text>
 <text x="620" y="57">FT8</text>
 <rect x="0" y="66" width="720" height="30" fill="#f1f6f8"/>
-<text x="14" y="87" class="call">KB8CMW</text>
+<text x="14" y="87" class="call">N5LPT</text>
 <text x="189" y="87">09/12/2026</text>
-<text x="362" y="87">15:33</text>
+<text x="362" y="87">16:03</text>
 <text x="509" y="87">15m</text>
 <text x="620" y="87">FT8</text>
 <rect x="0" y="96" width="720" height="30" fill="#fff"/>
-<text x="14" y="117" class="call">KN4ODS</text>
+<text x="14" y="117" class="call">KB8CMW</text>
 <text x="189" y="117">09/12/2026</text>
-<text x="362" y="117">15:04</text>
+<text x="362" y="117">15:33</text>
 <text x="509" y="117">15m</text>
 <text x="620" y="117">FT8</text>
 <rect x="0" y="126" width="720" height="30" fill="#f1f6f8"/>
-<text x="14" y="147" class="call">HS0ZET</text>
+<text x="14" y="147" class="call">KN4ODS</text>
 <text x="189" y="147">09/12/2026</text>
-<text x="362" y="147">12:39</text>
+<text x="362" y="147">15:04</text>
 <text x="509" y="147">15m</text>
 <text x="620" y="147">FT8</text>
 <rect x="0" y="156" width="720" height="30" fill="#fff"/>
-<text x="14" y="177" class="call">K3JGJ</text>
+<text x="14" y="177" class="call">HS0ZET</text>
 <text x="189" y="177">09/12/2026</text>
-<text x="362" y="177">12:26</text>
+<text x="362" y="177">12:39</text>
 <text x="509" y="177">15m</text>
 <text x="620" y="177">FT8</text>
 <rect x="0" y="186" width="720" height="30" fill="#f1f6f8"/>
-<text x="14" y="207" class="call">EA8/DH2JD</text>
+<text x="14" y="207" class="call">K3JGJ</text>
 <text x="189" y="207">09/12/2026</text>
-<text x="362" y="207">12:22</text>
+<text x="362" y="207">12:26</text>
 <text x="509" y="207">15m</text>
 <text x="620" y="207">FT8</text>
 <rect x="0" y="216" width="720" height="30" fill="#fff"/>
-<text x="14" y="237" class="call">XJ1M</text>
+<text x="14" y="237" class="call">EA8/DH2JD</text>
 <text x="189" y="237">09/12/2026</text>
-<text x="362" y="237">11:23</text>
+<text x="362" y="237">12:22</text>
 <text x="509" y="237">15m</text>
 <text x="620" y="237">FT8</text>
 <rect x="0" y="246" width="720" height="30" fill="#f1f6f8"/>
-<text x="14" y="267" class="call">R85TOO</text>
+<text x="14" y="267" class="call">XJ1M</text>
 <text x="189" y="267">09/12/2026</text>
-<text x="362" y="267">11:07</text>
+<text x="362" y="267">11:23</text>
 <text x="509" y="267">15m</text>
 <text x="620" y="267">FT8</text>
 <rect x="0" y="276" width="720" height="30" fill="#fff"/>
-<text x="14" y="297" class="call">BA7CK</text>
+<text x="14" y="297" class="call">R85TOO</text>
 <text x="189" y="297">09/12/2026</text>
-<text x="362" y="297">10:11</text>
+<text x="362" y="297">11:07</text>
 <text x="509" y="297">15m</text>
 <text x="620" y="297">FT8</text>
 <rect x="0" y="306" width="720" height="30" fill="#f1f6f8"/>
-<text x="14" y="327" class="call">LP6E</text>
+<text x="14" y="327" class="call">BA7CK</text>
 <text x="189" y="327">09/12/2026</text>
-<text x="362" y="327">10:07</text>
+<text x="362" y="327">10:11</text>
 <text x="509" y="327">15m</text>
 <text x="620" y="327">FT8</text>
 <rect x="0" y="336" width="720" height="30" fill="#fff"/>
-<text x="14" y="357" class="call">RZ8U</text>
+<text x="14" y="357" class="call">LP6E</text>
 <text x="189" y="357">09/12/2026</text>
-<text x="362" y="357">09:28</text>
+<text x="362" y="357">10:07</text>
 <text x="509" y="357">15m</text>
 <text x="620" y="357">FT8</text>
 <rect x="0" y="366" width="720" height="30" fill="#f1f6f8"/>
-<text x="14" y="387" class="call">UN7EAN</text>
+<text x="14" y="387" class="call">RZ8U</text>
 <text x="189" y="387">09/12/2026</text>
-<text x="362" y="387">08:37</text>
+<text x="362" y="387">09:28</text>
 <text x="509" y="387">15m</text>
 <text x="620" y="387">FT8</text>
 <rect x="0" y="396" width="720" height="30" fill="#fff"/>
-<text x="14" y="417" class="call">UN0NZZ</text>
+<text x="14" y="417" class="call">UN7EAN</text>
 <text x="189" y="417">09/12/2026</text>
-<text x="362" y="417">08:08</text>
+<text x="362" y="417">08:37</text>
 <text x="509" y="417">15m</text>
 <text x="620" y="417">FT8</text>
 <rect x="0" y="426" width="720" height="30" fill="#f1f6f8"/>
-<text x="14" y="447" class="call">BH4TVU</text>
+<text x="14" y="447" class="call">UN0NZZ</text>
 <text x="189" y="447">09/12/2026</text>
-<text x="362" y="447">07:59</text>
+<text x="362" y="447">08:08</text>
 <text x="509" y="447">15m</text>
 <text x="620" y="447">FT8</text>
 <rect x="0" y="456" width="720" height="30" fill="#fff"/>
-<text x="14" y="477" class="call">JS2SAI</text>
+<text x="14" y="477" class="call">BH4TVU</text>
 <text x="189" y="477">09/12/2026</text>
-<text x="362" y="477">07:54</text>
+<text x="362" y="477">07:59</text>
 <text x="509" y="477">15m</text>
 <text x="620" y="477">FT8</text>
 <rect x="0" y="486" width="720" height="30" fill="#f1f6f8"/>
-<text x="14" y="507" class="call">JA1NFD</text>
+<text x="14" y="507" class="call">JS2SAI</text>
 <text x="189" y="507">09/12/2026</text>
-<text x="362" y="507">07:47</text>
+<text x="362" y="507">07:54</text>
 <text x="509" y="507">15m</text>
 <text x="620" y="507">FT8</text>
 <rect x="0" y="516" width="720" height="30" fill="#fff"/>
-<text x="14" y="537" class="call">JA1UQI</text>
+<text x="14" y="537" class="call">JA1NFD</text>
 <text x="189" y="537">09/12/2026</text>
-<text x="362" y="537">07:41</text>
+<text x="362" y="537">07:47</text>
 <text x="509" y="537">15m</text>
 <text x="620" y="537">FT8</text>
 <rect x="0" y="546" width="720" height="30" fill="#f1f6f8"/>
-<text x="14" y="567" class="call">RA0SMS</text>
+<text x="14" y="567" class="call">JA1UQI</text>
 <text x="189" y="567">09/12/2026</text>
-<text x="362" y="567">07:37</text>
+<text x="362" y="567">07:41</text>
 <text x="509" y="567">15m</text>
 <text x="620" y="567">FT8</text>
 <rect x="0" y="576" width="720" height="30" fill="#fff"/>
-<text x="14" y="597" class="call">UN0LK</text>
+<text x="14" y="597" class="call">RA0SMS</text>
 <text x="189" y="597">09/12/2026</text>
-<text x="362" y="597">07:31</text>
+<text x="362" y="597">07:37</text>
 <text x="509" y="597">15m</text>
 <text x="620" y="597">FT8</text>
 <rect x="0" y="606" width="720" height="30" fill="#f1f6f8"/>
-<text x="14" y="627" class="call">K1RZ</text>
+<text x="14" y="627" class="call">UN0LK</text>
 <text x="189" y="627">09/12/2026</text>
-<text x="362" y="627">04:23</text>
-<text x="509" y="627">40m</text>
-<text x="620" y="627">FT4</text>
+<text x="362" y="627">07:31</text>
+<text x="509" y="627">15m</text>
+<text x="620" y="627">FT8</text>
 <rect x="0" y="636" width="720" height="30" fill="#fff"/>
-<text x="14" y="657" class="call">W9XY</text>
+<text x="14" y="657" class="call">K1RZ</text>
 <text x="189" y="657">09/12/2026</text>
-<text x="362" y="657">04:16</text>
+<text x="362" y="657">04:23</text>
 <text x="509" y="657">40m</text>
 <text x="620" y="657">FT4</text>
 <rect x="0" y="666" width="720" height="30" fill="#f1f6f8"/>
-<text x="14" y="687" class="call">WD3I</text>
+<text x="14" y="687" class="call">W9XY</text>
 <text x="189" y="687">09/12/2026</text>
-<text x="362" y="687">04:11</text>
+<text x="362" y="687">04:16</text>
 <text x="509" y="687">40m</text>
 <text x="620" y="687">FT4</text>
 <rect x="0" y="696" width="720" height="30" fill="#fff"/>
-<text x="14" y="717" class="call">NP3F</text>
+<text x="14" y="717" class="call">WD3I</text>
 <text x="189" y="717">09/12/2026</text>
-<text x="362" y="717">04:00</text>
+<text x="362" y="717">04:11</text>
 <text x="509" y="717">40m</text>
 <text x="620" y="717">FT4</text>
 <rect x="0" y="726" width="720" height="30" fill="#f1f6f8"/>
-<text x="14" y="747" class="call">WP4SBC</text>
+<text x="14" y="747" class="call">NP3F</text>
 <text x="189" y="747">09/12/2026</text>
-<text x="362" y="747">03:11</text>
+<text x="362" y="747">04:00</text>
 <text x="509" y="747">40m</text>
 <text x="620" y="747">FT4</text>
 <rect x="0" y="756" width="720" height="30" fill="#fff"/>
-<text x="14" y="777" class="call">W3DQS</text>
+<text x="14" y="777" class="call">WP4SBC</text>
 <text x="189" y="777">09/12/2026</text>
-<text x="362" y="777">02:24</text>
+<text x="362" y="777">03:11</text>
 <text x="509" y="777">40m</text>
 <text x="620" y="777">FT4</text>
 <rect x="0" y="786" width="720" height="30" fill="#f1f6f8"/>
-<text x="14" y="807" class="call">VA7QI</text>
+<text x="14" y="807" class="call">W3DQS</text>
 <text x="189" y="807">09/12/2026</text>
-<text x="362" y="807">02:19</text>
+<text x="362" y="807">02:24</text>
 <text x="509" y="807">40m</text>
 <text x="620" y="807">FT4</text>
 <rect x="0" y="816" width="720" height="30" fill="#fff"/>
-<text x="14" y="837" class="call">K2AD</text>
+<text x="14" y="837" class="call">VA7QI</text>
 <text x="189" y="837">09/12/2026</text>
-<text x="362" y="837">02:12</text>
+<text x="362" y="837">02:19</text>
 <text x="509" y="837">40m</text>
 <text x="620" y="837">FT4</text>
 <rect x="0" y="846" width="720" height="30" fill="#f1f6f8"/>
-<text x="14" y="867" class="call">EA8AID</text>
+<text x="14" y="867" class="call">K2AD</text>
 <text x="189" y="867">09/12/2026</text>
-<text x="362" y="867">01:12</text>
+<text x="362" y="867">02:12</text>
 <text x="509" y="867">40m</text>
 <text x="620" y="867">FT4</text>
 <rect x="0" y="876" width="720" height="30" fill="#fff"/>
-<text x="14" y="897" class="call">WP4YR</text>
+<text x="14" y="897" class="call">EA8AID</text>
 <text x="189" y="897">09/12/2026</text>
-<text x="362" y="897">00:43</text>
+<text x="362" y="897">01:12</text>
 <text x="509" y="897">40m</text>
 <text x="620" y="897">FT4</text>
 <rect x="0" y="906" width="720" height="30" fill="#f1f6f8"/>
-<text x="14" y="927" class="call">J88IH</text>
-<text x="189" y="927">08/12/2026</text>
-<text x="362" y="927">23:37</text>
+<text x="14" y="927" class="call">WP4YR</text>
+<text x="189" y="927">09/12/2026</text>
+<text x="362" y="927">00:43</text>
 <text x="509" y="927">40m</text>
 <text x="620" y="927">FT4</text>
 <rect x="0" y="936" width="720" height="30" fill="#fff"/>
-<text x="14" y="957" class="call">WA0YPC</text>
+<text x="14" y="957" class="call">J88IH</text>
 <text x="189" y="957">08/12/2026</text>
-<text x="362" y="957">23:36</text>
+<text x="362" y="957">23:37</text>
 <text x="509" y="957">40m</text>
 <text x="620" y="957">FT4</text>
 <rect x="0" y="966" width="720" height="30" fill="#f1f6f8"/>
-<text x="14" y="987" class="call">K9LZJ</text>
+<text x="14" y="987" class="call">WA0YPC</text>
 <text x="189" y="987">08/12/2026</text>
-<text x="362" y="987">22:01</text>
+<text x="362" y="987">23:36</text>
 <text x="509" y="987">40m</text>
-<text x="620" y="987">FT8</text>
+<text x="620" y="987">FT4</text>
 <rect x="0" y="996" width="720" height="30" fill="#fff"/>
-<text x="14" y="1017" class="call">4X8NER</text>
+<text x="14" y="1017" class="call">K9LZJ</text>
 <text x="189" y="1017">08/12/2026</text>
-<text x="362" y="1017">21:51</text>
-<text x="509" y="1017">30m</text>
+<text x="362" y="1017">22:01</text>
+<text x="509" y="1017">40m</text>
 <text x="620" y="1017">FT8</text>
 <rect x="0" y="1026" width="720" height="30" fill="#f1f6f8"/>
-<text x="14" y="1047" class="call">WV4P</text>
+<text x="14" y="1047" class="call">4X8NER</text>
 <text x="189" y="1047">08/12/2026</text>
-<text x="362" y="1047">16:41</text>
-<text x="509" y="1047">20m</text>
+<text x="362" y="1047">21:51</text>
+<text x="509" y="1047">30m</text>
 <text x="620" y="1047">FT8</text>
 <rect x="0" y="1056" width="720" height="30" fill="#fff"/>
-<text x="14" y="1077" class="call">N3NVA</text>
+<text x="14" y="1077" class="call">WV4P</text>
 <text x="189" y="1077">08/12/2026</text>
-<text x="362" y="1077">15:37</text>
-<text x="509" y="1077">15m</text>
+<text x="362" y="1077">16:41</text>
+<text x="509" y="1077">20m</text>
 <text x="620" y="1077">FT8</text>
 <rect x="0" y="1086" width="720" height="30" fill="#f1f6f8"/>
-<text x="14" y="1107" class="call">AC4Q</text>
+<text x="14" y="1107" class="call">N3NVA</text>
 <text x="189" y="1107">08/12/2026</text>
-<text x="362" y="1107">15:31</text>
+<text x="362" y="1107">15:37</text>
 <text x="509" y="1107">15m</text>
 <text x="620" y="1107">FT8</text>
 <rect x="0" y="1116" width="720" height="30" fill="#fff"/>
-<text x="14" y="1137" class="call">W8NK</text>
+<text x="14" y="1137" class="call">AC4Q</text>
 <text x="189" y="1137">08/12/2026</text>
-<text x="362" y="1137">15:26</text>
+<text x="362" y="1137">15:31</text>
 <text x="509" y="1137">15m</text>
 <text x="620" y="1137">FT8</text>
 <rect x="0" y="1146" width="720" height="30" fill="#f1f6f8"/>
-<text x="14" y="1167" class="call">4Z8NER</text>
+<text x="14" y="1167" class="call">W8NK</text>
 <text x="189" y="1167">08/12/2026</text>
-<text x="362" y="1167">14:56</text>
+<text x="362" y="1167">15:26</text>
 <text x="509" y="1167">15m</text>
 <text x="620" y="1167">FT8</text>
 <rect x="0" y="1176" width="720" height="30" fill="#fff"/>
-<text x="14" y="1197" class="call">8P6GY</text>
+<text x="14" y="1197" class="call">4Z8NER</text>
 <text x="189" y="1197">08/12/2026</text>
-<text x="362" y="1197">11:53</text>
-<text x="509" y="1197">17m</text>
+<text x="362" y="1197">14:56</text>
+<text x="509" y="1197">15m</text>
 <text x="620" y="1197">FT8</text>
 <rect x="0" y="1206" width="720" height="30" fill="#f1f6f8"/>
-<text x="14" y="1227" class="call">JA2JID</text>
+<text x="14" y="1227" class="call">8P6GY</text>
 <text x="189" y="1227">08/12/2026</text>
-<text x="362" y="1227">09:49</text>
+<text x="362" y="1227">11:53</text>
 <text x="509" y="1227">17m</text>
 <text x="620" y="1227">FT8</text>
 <rect x="0" y="1236" width="720" height="30" fill="#fff"/>
-<text x="14" y="1257" class="call">ZL1KS</text>
+<text x="14" y="1257" class="call">JA2JID</text>
 <text x="189" y="1257">08/12/2026</text>
-<text x="362" y="1257">09:14</text>
+<text x="362" y="1257">09:49</text>
 <text x="509" y="1257">17m</text>
 <text x="620" y="1257">FT8</text>
 <rect x="0" y="1266" width="720" height="30" fill="#f1f6f8"/>
-<text x="14" y="1287" class="call">4L/SV8DJW</text>
+<text x="14" y="1287" class="call">ZL1KS</text>
 <text x="189" y="1287">08/12/2026</text>
-<text x="362" y="1287">08:31</text>
+<text x="362" y="1287">09:14</text>
 <text x="509" y="1287">17m</text>
 <text x="620" y="1287">FT8</text>
 <rect x="0" y="1296" width="720" height="30" fill="#fff"/>
-<text x="14" y="1317" class="call">HL3IB</text>
+<text x="14" y="1317" class="call">4L/SV8DJW</text>
 <text x="189" y="1317">08/12/2026</text>
-<text x="362" y="1317">07:52</text>
+<text x="362" y="1317">08:31</text>
 <text x="509" y="1317">17m</text>
 <text x="620" y="1317">FT8</text>
 <rect x="0" y="1326" width="720" height="30" fill="#f1f6f8"/>
-<text x="14" y="1347" class="call">K5KPE</text>
-<text x="189" y="1347">07/12/2026</text>
-<text x="362" y="1347">16:09</text>
-<text x="509" y="1347">15m</text>
-<text x="620" y="1347">FT4</text>
+<text x="14" y="1347" class="call">HL3IB</text>
+<text x="189" y="1347">08/12/2026</text>
+<text x="362" y="1347">07:52</text>
+<text x="509" y="1347">17m</text>
+<text x="620" y="1347">FT8</text>
 <rect x="0" y="1356" width="720" height="30" fill="#fff"/>
-<text x="14" y="1377" class="call">W2W</text>
+<text x="14" y="1377" class="call">K5KPE</text>
 <text x="189" y="1377">07/12/2026</text>
-<text x="362" y="1377">16:06</text>
+<text x="362" y="1377">16:09</text>
 <text x="509" y="1377">15m</text>
 <text x="620" y="1377">FT4</text>
 <rect x="0" y="1386" width="720" height="30" fill="#f1f6f8"/>
-<text x="14" y="1407" class="call">CN8VX</text>
+<text x="14" y="1407" class="call">W2W</text>
 <text x="189" y="1407">07/12/2026</text>
-<text x="362" y="1407">16:05</text>
+<text x="362" y="1407">16:06</text>
 <text x="509" y="1407">15m</text>
 <text x="620" y="1407">FT4</text>
 <rect x="0" y="1416" width="720" height="30" fill="#fff"/>
-<text x="14" y="1437" class="call">N4EMG</text>
+<text x="14" y="1437" class="call">CN8VX</text>
 <text x="189" y="1437">07/12/2026</text>
-<text x="362" y="1437">16:04</text>
+<text x="362" y="1437">16:05</text>
 <text x="509" y="1437">15m</text>
 <text x="620" y="1437">FT4</text>
 <rect x="0" y="1446" width="720" height="30" fill="#f1f6f8"/>
-<text x="14" y="1467" class="call">K2ZJ</text>
+<text x="14" y="1467" class="call">N4EMG</text>
 <text x="189" y="1467">07/12/2026</text>
-<text x="362" y="1467">16:03</text>
+<text x="362" y="1467">16:04</text>
 <text x="509" y="1467">15m</text>
 <text x="620" y="1467">FT4</text>
 <rect x="0" y="1476" width="720" height="30" fill="#fff"/>
-<text x="14" y="1497" class="call">K9NOX</text>
+<text x="14" y="1497" class="call">K2ZJ</text>
 <text x="189" y="1497">07/12/2026</text>
-<text x="362" y="1497">15:53</text>
+<text x="362" y="1497">16:03</text>
 <text x="509" y="1497">15m</text>
 <text x="620" y="1497">FT4</text>
 <rect x="0" y="1506" width="720" height="30" fill="#f1f6f8"/>
-<text x="14" y="1527" class="call">KG5AR</text>
+<text x="14" y="1527" class="call">K9NOX</text>
 <text x="189" y="1527">07/12/2026</text>
-<text x="362" y="1527">15:39</text>
+<text x="362" y="1527">15:53</text>
 <text x="509" y="1527">15m</text>
-<text x="620" y="1527">FT8</text>
+<text x="620" y="1527">FT4</text>
 </svg>
