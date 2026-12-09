@@ -1,54 +1,42 @@
-<!doctype html>
-<html lang="fr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<noscript><meta http-equiv="refresh" content="90"></noscript>
-<title>Mon carnet Horizon Log · HB9TIH</title>
-<style>
-*{box-sizing:border-box}
-body{margin:0;color:#172d40;background:#fff;font:clamp(17px,2vw,21px)/1.4 "Segoe UI",Arial,sans-serif}
-main{width:100%;padding:6px 4px}
-header{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 4px 10px}
-h1{font-size:clamp(22px,3.2vw,32px);line-height:1.15;margin:0}
-p{font-size:16px;margin:4px 0 0;color:#465b6d}
-.expand{display:inline-block;flex:none;padding:6px 12px;border:1px solid #076862;border-radius:6px;color:#075b55;font-size:16px;font-weight:650;text-decoration:none}
-.expand:hover,.expand:focus-visible{background:#e7f5f1}
-#grand-format:target .expand{display:none}
-#apercu,#image{display:block;width:100%;height:auto}
-table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
-th,td{text-align:left;padding:6px clamp(4px,.8vw,14px);white-space:nowrap}
-th{background:#18364c;color:white;position:sticky;top:0}
-tbody tr:nth-child(even){background:#f1f6f8}
-td:first-child{color:#076862;font-weight:650}
-td:nth-last-child(-n+2){font-weight:650}
-.station{display:inline-flex;align-items:center;gap:6px}
-.flag-slot{width:24px;flex:none;display:inline-flex}
-.flag-slot img{width:24px;height:18px}
-#apercu[hidden],[hidden]{display:none}
-@media(max-width:720px){
-  body{font-size:clamp(15px,4.5vw,20px)}
-  header{align-items:flex-start;flex-wrap:wrap}
-  p,.expand{font-size:14px}
-  table,tbody{display:block}
-  thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-  tbody tr{display:grid;grid-template-columns:22% 24% 32% 22%;padding:4px 0}
-  td{padding:3px 4px}
-  td:first-child{grid-column:span 2;white-space:normal;overflow-wrap:anywhere}
-  td:nth-child(6)::before{content:"RX "}
-  td:nth-child(7)::before{content:"TX "}
-}
-</style>
-</head>
-<body><main id="grand-format">
-<header><div><h1>Mon carnet Horizon Log</h1><p>HB9TIH · 50 derniers QSO · Heures UTC</p></div><a class="expand" href="?vue=large#grand-format" target="_blank" rel="noopener">Ouvrir en grand ↗</a></header>
-<div id="contacts">
-<picture id="apercu"><source media="(max-width:720px)" srcset="https://raw.githubusercontent.com/hb9tih/dx-world-map/refs/heads/horizon-carnet-live/qso-compact.svg?vue=large"><img id="image" src="https://raw.githubusercontent.com/hb9tih/dx-world-map/refs/heads/horizon-carnet-live/qso.svg?vue=large" alt="Tableau des derniers contacts de HB9TIH, avec le drapeau DXCC, l’indicatif, la date, l’heure UTC, la bande, le mode, le rapport reçu et le rapport envoyé"></picture>
-<table id="liste" hidden aria-label="Derniers QSO de HB9TIH"><thead><tr><th scope="col">Indicatif</th><th scope="col">Date UTC</th><th scope="col">Heure UTC</th><th scope="col">Bande</th><th scope="col">Mode</th><th scope="col" title="Rapport reçu par HB9TIH">Rapport RX</th><th scope="col" title="Rapport envoyé par HB9TIH">Rapport TX</th></tr></thead><tbody></tbody></table>
-</div></main>
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mon carnet Horizon Log · HB9TIH</title><noscript><meta http-equiv="refresh" content="90"></noscript><style>*{box-sizing:border-box}html{color-scheme:light}body{margin:0;background:#f1f5f6;color:#192e3b;font:clamp(17px,1.8vw,20px)/1.4 'Segoe UI',Arial,sans-serif}main{max-width:1640px;margin:auto;padding:6px}
+.mast{position:relative;isolation:isolate;overflow:hidden;border-radius:14px;background:#102e3b;color:#fff;padding:15px clamp(14px,3vw,34px) 18px}.terrain{position:absolute;z-index:-1;right:0;bottom:0;width:min(62%,690px);height:100%;opacity:.9}
+.top,.heading,.identity,.tools,.brand,.meta,.expand,.field{display:flex;align-items:center}.top,.tools{justify-content:space-between;gap:12px}.brand{gap:8px;font-size:16px;font-weight:650;letter-spacing:.01em}.brand svg{color:#81ecce}.expand{gap:7px;background:#173d49;color:#fff;padding:6px 10px;border:1px solid #5c8086;border-radius:7px;font-size:14px;text-decoration:none;font-weight:650}.expand:hover,.expand:focus-visible{background:#255561}#grand-format:target .expand{display:none}
+.identity{gap:13px;margin-top:12px}.swiss{display:inline-flex;width:34px;height:34px;flex:none}.identity h1{font:760 clamp(35px,5vw,52px)/.98 'Segoe UI',Arial,sans-serif;letter-spacing:-.045em;margin:0}.meta{gap:6px;margin:8px 0 0;color:#d6e9e9;font-size:15px}.panel{margin-top:10px;background:white;border:1px solid #cbd8da;border-radius:12px;overflow:hidden}
+.tools{padding:12px clamp(10px,2vw,24px);flex-wrap:wrap}.heading{gap:10px}.book{width:38px;height:38px;display:grid;place-items:center;border-radius:10px;background:#e0f3ee;color:#14695f}h2{font-size:clamp(21px,2.4vw,29px);letter-spacing:-.03em;line-height:1.15;margin:0}.stats{font-size:14px;color:#4f6269;margin:3px 0 0}.field{height:40px;border:1px solid #a6bdbf;border-radius:7px;overflow:hidden;width:235px;max-width:100%;background:#fff}.field:focus-within{outline:2px solid #176c69;outline-offset:1px}.field input{width:100%;min-width:0;border:0;outline:0;background:transparent;font:inherit;font-size:16px;padding:5px 9px;color:#142f38}.field button{display:grid;place-items:center;align-self:stretch;width:42px;flex:none;border:0;background:#e7f1f1;color:#164d55;cursor:pointer}.field button:hover{background:#cce8e2}.empty{padding:16px}.empty button{font:inherit;color:#075f60;background:white;border:1px solid #96afaf;border-radius:5px;padding:5px 9px;cursor:pointer}
+#apercu,#image{display:block;width:100%;height:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:left;white-space:nowrap;padding:7px clamp(4px,1vw,18px)}th{background:#173c4b;color:white;font-size:max(.88em,15px);font-weight:650}th svg{vertical-align:-3px;margin-right:3px}td{border-bottom:1px solid #e1e9ea}tbody tr:nth-child(even){background:#f4f8f8}tbody tr:hover{background:#e9f3f1}td:first-child{font-weight:700;color:#09685f}.station{display:inline-flex;align-items:center;gap:7px}.flag-slot{width:24px;flex:none;display:inline-flex}.flag-slot img{width:24px;height:18px}.mode{display:inline-block;font-size:.86em;font-weight:650;padding:1px 8px;background:#e4f1ed;color:#20584f;border-radius:5px}
+td:nth-last-child(-n+2){font-family:Consolas,'Courier New',monospace;font-weight:bold}td:nth-child(6){color:#125770}td:nth-child(7){color:#934418}#apercu[hidden],[hidden],tr[hidden]{display:none!important}
+@media(max-width:720px){main{padding:3px}.mast{padding:12px 14px 14px}.terrain{width:60%;opacity:.48}.tools{gap:8px}.field{flex:1 1 180px}.identity{margin-top:8px}.meta{font-size:14px}.book{height:33px;width:33px}body{font-size:clamp(16px,4vw,20px)}table,tbody{display:block}thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}tbody tr{display:grid;grid-template-columns:22% 24% 32% 22%;padding:6px 3px;border-top:1px solid #dce6e7}td{border:0;padding:2px 3px}td:first-child{grid-column:span 2;white-space:normal;overflow-wrap:anywhere}td:nth-child(6)::before{content:"RX "}td:nth-child(7)::before{content:"TX "}}</style></head><body><main id="grand-format"><header class="mast"><svg class="terrain" aria-hidden="true" viewBox="0 0 560 155" preserveAspectRatio="xMaxYMax slice" fill="none">
+<defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0v28" stroke="#40606b" opacity=".33"/></pattern></defs><path fill="url(#grid)" d="M0 0h560v155H0z"/>
+<g stroke="#416978" opacity=".65"><circle cx="413" cy="86" r="42"/><circle cx="413" cy="86" r="67"/><circle cx="413" cy="86" r="93"/><path d="M298 85h228m-112-85v145" stroke-dasharray="3 8"/></g>
+<path d="m0 143 67-21 48 8 61-37 20 12 52-47 24 30 23-11 41 34 59-19 38 20 45-44 31 24 51-20v83H0z" fill="#214b57"/>
+<path d="m15 154 122-21 52 6 49-25 19 4 60-39 41 22 26-10 47 25 57-15 30 8 42-15v61H15z" fill="#2b5c63"/>
+<path d="m0 154 120-8 77 5 76-17 23 4 54-16 65 11 59-18 35 6 51-9v43H0z" fill="#183e48"/>
+<g stroke="#a8d4cb" stroke-width="1.6"><path d="m387 128 11-54 10 56m-19-8 16-11-13-3 10-10-8-4 7-7m-32 45 28-48 26 46M383 75l54-19m-51 5 10 22m2-26 10 22m2-26 10 22m2-26 10 22"/></g></svg><div class="top"><span class="brand"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h4l3-8 5 16 3-10 2 2h3"/></svg> Horizon Log</span><a class="expand" href="?vue=large#grand-format" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg> Ouvrir en grand</a></div><div class="identity"><svg class="swiss" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="5" fill="#d33546"/><path d="M13 6h6v7h7v6h-7v7h-6v-7H6v-6h7z" fill="white"/></svg><h1>HB9TIH</h1></div><p class="meta"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v12m-4 0h8M8.7 5.6a5 5 0 0 0 0 7m6.6-7a5 5 0 0 1 0 7M6 3a8.5 8.5 0 0 0 0 12.5M18 3a8.5 8.5 0 0 1 0 12.5"/><circle cx="12" cy="9" r="1.4"/></svg> Station radioamateur suisse</p></header><section class="panel" aria-labelledby="titre"><div class="tools"><div class="heading"><span class="book"><svg xmlns="http://www.w3.org/2000/svg" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3.5h13.5A2.5 2.5 0 0 1 20 6v14H6a2 2 0 0 1-2-2zM4 17h16M8 4v13m3-9h5m-5 3h4"/></svg></span><div><h2 id="titre">Carnet de trafic</h2><p class="stats"><span id="bilan" aria-live="polite">50 derniers QSO</span> · Heures UTC</p></div></div><form id="recherche" class="field" method="get" action="carnet-horizon.html#grand-format" target="_blank" rel="noopener" role="search"><input type="search" name="indicatif" maxlength="30" aria-label="Rechercher un indicatif" placeholder="Chercher un indicatif"><button aria-label="Rechercher" title="Rechercher"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg></button></form></div><div id="contacts"><picture id="apercu"><source media="(max-width:720px)" srcset="https://raw.githubusercontent.com/hb9tih/dx-world-map/refs/heads/horizon-carnet-live/qso-compact.svg?style=station"><img id="image" src="https://raw.githubusercontent.com/hb9tih/dx-world-map/refs/heads/horizon-carnet-live/qso.svg?style=station" alt="Derniers QSO de HB9TIH avec les drapeaux DXCC, dates, heures UTC, bandes, modes et rapports RX et TX"></picture><table id="liste" hidden aria-label="Derniers QSO de HB9TIH"><thead><tr><th scope="col">Indicatif</th><th scope="col">Date UTC</th><th scope="col">Heure UTC</th><th scope="col">Bande</th><th scope="col">Mode</th><th scope="col"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v11m-4-4 4 4 4-4M4 15v5h16v-5"/></svg> Rapport RX</th><th scope="col"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V4m-4 4 4-4 4 4M4 15v5h16v-5"/></svg> Rapport TX</th></tr></thead><tbody></tbody></table><div id="vide" class="empty" hidden><p>Aucun QSO à afficher pour cette recherche.</p><button id="reinitialiser" type="button">Afficher tous les QSO</button></div></div></section></main>
 <script>
 const source = 'https://raw.githubusercontent.com/hb9tih/dx-world-map/refs/heads/horizon-carnet-live/qso.json';
 const liste = document.getElementById('liste');
+const form = document.getElementById('recherche');
+const champ = form.elements.indicatif;
+const bilan = document.getElementById('bilan');
+const vide = document.getElementById('vide');
+champ.value = (new URLSearchParams(location.search).get('indicatif') || '').slice(0, 30);
+let disponibilite = false;
+function filtrer() {
+  if (!disponibilite) return;
+  const query = champ.value.trim().toUpperCase();
+  const rows = Array.from(liste.tBodies[0].rows);
+  let count = 0;
+  for (const row of rows) {
+    row.hidden = !row.cells[0].textContent.toUpperCase().includes(query);
+    if (!row.hidden) count++;
+  }
+  bilan.textContent = query ? count + (count > 1 ? ' contacts affichés' : ' contact affiché') : rows.length + ' derniers QSO';
+  vide.hidden = count !== 0;
+  liste.hidden = count === 0;
+}
+champ.addEventListener('input', filtrer);
+form.addEventListener('submit', e => { if (disponibilite) { e.preventDefault(); filtrer(); } });
+document.getElementById('reinitialiser').addEventListener('click', () => { champ.value = ''; filtrer(); champ.focus(); });
 async function actualiser() {
   if (document.hidden) return;
   try {
@@ -75,13 +63,18 @@ async function actualiser() {
       }
       station.append(slot, row[0]);
       tr.insertCell().append(station);
-      for (const value of row.slice(1)) tr.insertCell().textContent = value;
+      for (const value of row.slice(1, 4)) tr.insertCell().textContent = value;
+      const mode = document.createElement('span');
+      mode.className = 'mode';
+      mode.textContent = row[4];
+      tr.insertCell().append(mode);
       const reports = log.reports?.[i];
       tr.insertCell().textContent = reports?.rx || '—';
       tr.insertCell().textContent = reports?.tx || '—';
     }
     liste.tBodies[0].replaceWith(body);
-    liste.hidden = false;
+    disponibilite = true;
+    filtrer();
     document.getElementById('apercu').hidden = true;
   } catch { /* Keep displaying the last successful table or the public image. */ }
 }
