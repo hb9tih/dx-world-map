@@ -12,11 +12,11 @@
 <body><main>
 <header><h1>Mon carnet Horizon Log</h1><p>HB9TIH · 50 derniers QSO · Heures UTC</p></header>
 <div id="contacts">
-<img id="image" src="https://raw.githubusercontent.com/hb9tih/dx-world-map/horizon-carnet-live/qso.svg" alt="Tableau des derniers contacts de HB9TIH, avec le drapeau DXCC, l’indicatif, la date, l’heure UTC, la bande, le mode, le rapport reçu et le rapport envoyé">
+<img id="image" src="https://raw.githubusercontent.com/hb9tih/dx-world-map/refs/heads/horizon-carnet-live/qso.svg" alt="Tableau des derniers contacts de HB9TIH, avec le drapeau DXCC, l’indicatif, la date, l’heure UTC, la bande, le mode, le rapport reçu et le rapport envoyé">
 <table id="liste" hidden aria-label="Derniers QSO de HB9TIH"><thead><tr><th scope="col">Indicatif</th><th scope="col">Date UTC</th><th scope="col">Heure UTC</th><th scope="col">Bande</th><th scope="col">Mode</th><th scope="col" title="Rapport reçu par HB9TIH">Rapport RX</th><th scope="col" title="Rapport envoyé par HB9TIH">Rapport TX</th></tr></thead><tbody></tbody></table>
 </div></main>
 <script>
-const source = 'https://raw.githubusercontent.com/hb9tih/dx-world-map/horizon-carnet-live/qso.json';
+const source = 'https://raw.githubusercontent.com/hb9tih/dx-world-map/refs/heads/horizon-carnet-live/qso.json';
 const liste = document.getElementById('liste');
 async function actualiser() {
   if (document.hidden) return;
@@ -25,6 +25,7 @@ async function actualiser() {
     if (!response.ok) return;
     const log = await response.json();
     if (log.station !== 'HB9TIH' || !Array.isArray(log.rows) || log.rows.length > 50) return;
+    if (!Array.isArray(log.reports) || log.reports.length !== log.rows.length) return;
     const body = document.createElement('tbody');
     for (const [i, row] of log.rows.entries()) {
       if (!Array.isArray(row) || row.length !== 5 || row.some(v => typeof v !== 'string')) return;
