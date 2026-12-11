@@ -26,7 +26,6 @@ SOFTWARE.
 </metadata>
 <defs>
 <image id="dxcc-1" width="24" height="18" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAwCAYAAAChS3wfAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKQSURBVGhD7Zm9SgNBFIV9El9AH8CfWtFWQdsUWmoRu9jY2dnZaaOdja2FtUJqJRCUQAgIElBBEEGInJUJ49mJuyc7mx1wDnxscnfu5e7ZndmJTt3PTA/GJRRxXwpTHFAIRdyXQjSAAwqhiPtSiAZwQCEUcV8K0QAOKIQi7kshGsABhaL67HU5NJa4L4XKDPh6ex20lxeTY1FxXwqVGfB8fJTUwLGouC+FygzA3UeN1vxs4aeA+1KYmAEvlxeDt+ur4We7jnkKcH6cJ4L7UpiYAbg45HRqm8ldt+vg++P6avK5f3bCqZnivhQmZsBH6y6V7+K9ecOpmeIaChMzAOJ8F+OIayiUagDupn1HO7WNVA2bh7WV4Vg8MXmfBq6j4NUALG7vzdvh9+7udjK/cTHQ0+FBqoZNr1FPxmE88rBeGCGG+i5xHQWvBmABM+fMogZwMdj12edd4LzZIJmY/RkGusR1FLwagIvkMQYY0j8/TcVtcN42jjGvURaPU/BqAIR5zON8MWrDxOMUvBuQtdAVYZR4nII3A3B3evt7qTE+waLqegp4nII3AyDM0dbc712eT4J/C0DJK8yzCahnXqUu8XgF7wZAeBv4WgxRJ+sPJ5yjUIoBEOZqURO6O1vOOc/iPIXSDICShbFRT+XlwewK84hzFUo1wIjz8pDnzhtxrkLpBuBCOK+9tDDcL+DoWjSz5r0tzlUo3QD8osMeH0deybkGLhrjfn5U5fslCHFfCqUb8Jd81IC4L4VoAAcUispHDYj7UqjcAGWujxL3pVCZAbhw1Pi3BmDFx/8AlPf9KHFfCpUZ4FPcl0I0gAMKoYj7UogGcEAhFHFfCtEADiiEIu5LIRrAAYVQxH0p/HsDvgGiMRKQ3FrwRQAAAABJRU5ErkJggg=="/>
-<image id="dxcc-100" width="24" height="18" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAwCAYAAAChS3wfAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAALOSURBVGhD7ZhNTxNBHMb5AlbxA9QjXwAOfAdjohe56p1AjRfxgMSDYDQSMCkeiBBaQ5AgZWtRL9UgXXBLuyW1IG3p2pbudvvCi29AXx4zQ7zMvYPJzJM8yebJ7iT7++/M/59tuzufgchuYwPRLAGwgWiWANhANEsAbCCaJQA2EM0SABuIZgmADUSzBMAGorkNgutcADROT/GrWsahbeFnpYR94wtqx8fsbVzEFUCjXkclo6MY8cCOKbDWXsBMqNgLz9CMgGg2GuxjLRU3AM1mE6VEAJVkCKb2CrnPU9hVXEgt3EIuOAh7U4EdV1D6GqCgeIkbAFJdK67ACLphLLuQUgaw+bIHq8+uYmexH+m395AJTmA/vYZyOsI+3jJxAUD2txmZQTG2hHRgCOrTbkTHO7HldlKrwx00yyy7UNyYpduBnBM8xAUAqX4h7EU2OIidxT6EhjtQnbuM334HdeV1O/SxLvpV5FenUNQV/Dmossu0RFwAkJN+L/YBhr8XmvsGtiacMCYdiI44sP7wAuKjF+mXsO25jl3/HVjRBRyViuwyLREXAEe2BVPzIOlzYct7E9tuJ6286TkzuU64nQiNXkPqzW0U4iHaJnmICwDyMpauIL/yHDu+AcTGu1Cea0d13kFdnrtEtwXZHrngAxTCHhwYGrtMS8QFQP3kBHbUC2ttEplAH9Qn3VAfddCqJ9xXEBnrpIdgMjAEU/fBini4DUZcABDZqQ3sp1SY2jSyH0dotcl5sDnVg2+L9/H9XT8K69O0VR5m+VSfiBuARq1Gh5xSXKHtML/yGBl/L1JL/ch/GoOpzaKSVFGKB+jQxEvcABCRFyPVJTOBGfYir7+HFT4bi0nvL+/qXKdAIq4A/ons70NDo+3xR9mmPZ/X4MPqXAD8T5I/RNhANEsAbCCaJQA2EM0SABuIZgmADUSzBMAGolkCYAPRLAGwgWj+C8lXY39TncmYAAAAAElFTkSuQmCC"/>
 <image id="dxcc-108" width="24" height="18" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAwCAYAAAChS3wfAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAUESURBVGhD7ZhPbFRVFMbZsnBh1EQTTYwaXXQhcaFCoglBSDBxAQ3EhchsINEmlaTE+ocGQrEYYmMhldoKlXRAW6YlU1I6tKWVTkmnFNpaaG2DlJCQNkZ048rdMd9N7uTOue++e9+8N68mw+KX13fnvXfP+c65557bNS+0b6ZyZg0fKDceCcAHyo1VFWBP32v0fvp1bTxOVkWAdR0b6dL0s/Tv8lpB2/hLYow/FwexC4Co/3n/sbzzkqW7j4vf+POlJjYB3vr57YKom8AzcWZDLAIcHK7wjLoJPBtXNpRUAEQ9e/tpzUFX8C6+wb8bJSUTIGjUTeAb+Bb/flRELsC7qQ00s/CU5ojk4e9PUCq1iU607KSqL2po974D4op7jON3/g4oVTZEKkDj6Cua4ZJ7s88JRyu2Jq3guWsj67RvAMzB5w1DJAL4RR0R/apxt+akC58d+cgzIzAX5uR2FEMoAbBdoYnhBqrOb9/boDkWBLyP7OHfBsiGsFtm0QKghUXzwo2K0nnJ5l1NnpkAYEOYdjqwALaoS1DcuCNhgJh8DpVi2+lAAqA58Yu6JHV+k+ZAFLSfeU+bS6WYdtpJAH548WXlGboyM0WnJi5Q+3gvdeWu0smxTurJ5ai5J0vfJnOU+HSQ1u/o0hy08WZlq3EpqARpp60CmA4vJiYnj9HiX3coOX+eRu6P0tm5Tjpxs4WOTTRR751LVJetpxsrU4KFu3/TN92XqbKqL+9kZVWv5riKLQskru20UQDXwwvneFsDJWoHPUH0z2RyNHnrDyHS8j8r1DzVSqdnOyh9e5i+To5QffOY5rRK1ec12px+2BooTwHCtLFI0y2Jbqo+PKQZz6k+fJWS6QXKzF+jzNIQnZvropsP5unH/pzvEuFz2vBrpwsECHt4ATAQAthSmQMxOkayYplklgbp4GgDHf3+hvYcMPUFNryyIS9AmKhLZnMva8YGIVHbT7v294tlghqBupGd+62gRgBTm+yK2k4LAVAxfxh/UXswKDYBsCzgJB/3Ylt1N/VM5ERGgAOtA/nfohBA7hIFSwAd1a+LT2ovBIE7orJ+R6dAHYMofEylrm2ATk+fowuLvXRyqE/UhmKXAHzjZwjPIuh3qrPxxva2vPGoBYA7xQXgYxwsgVMTKbFjYOvkc7pgOkV6CgCg1FgRBbG2/mNhNKKaTE9rzqh82fiLuLoUTUQe2+eDlWVtTj/gA4+6kwCSQ8MV9DBAcUQb/NPFQsex7k1pbnMcqEKlL36izekFbIbt3B+OVQCArSNINrzzQZOnA17gN9sykYUTy8ulFYatfLsz4SSABK2lSzaYDkNwhDuLe54d8l5epYC2Nhi21Qy8qtntRyABgDgYzdhbZLSsLgJwMVTH1SK6be9RbQ4V2OR6AFIJLIAEW+Y9n6MxUhVGcydtqCLIHQJLypT6iLrLocdE0QIAWwPlIgJP/+/OXs//jQKJ9037fufk80VFXSWUABJsM34N1JHGhOa4C3jPK/LIvDD/BlOJRACJXwOFKMoewQbqhynqyLiwUVeJVABg2zIR0UzfBjreslMI8uG+OnHFPXYPr4gLASOMukrkAkiCNlB+mNrYKCiZAED8V8lhyzThdXiJmpIKIHFtoCR4tpRRV4lFAIDChW2LO8sJ0sZGQWwCSEwNlOvhJWpiFwDwBiruqKusigASFLgwbWwUrKoA/wceCcAHyo2yF+A/kD8FC01gYFoAAAAASUVORK5CYII="/>
 <image id="dxcc-116" width="24" height="18" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAwCAYAAAChS3wfAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAB/SURBVGhD7dAhAcBAEMTAk/CguivwFdTFlWclZMGQwMx+s2bDYNMBDDYdwGDTAQw2HcBg0wEMNh3AYNMBDDYdwGDTAQw2HcBg0wEMNjPPu2oRbCLYRLCJYBPBJoJNBJsINhFsIthEsLlz1qwDGGw6gMGmAxhsOoDBpgMYbPQDfmeDA6VQrPDCAAAAAElFTkSuQmCC"/>
 <image id="dxcc-15" width="24" height="18" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAwCAYAAAChS3wfAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACDSURBVGhD7dAxEQMxAANBI3kCQRDCzyh4nF6CsNLMNVvqXHwnQdsOSNC2AxK07YAEbTsgQdsOSNC2AxK07YAEbed830tXoFWgVaBVoFWgVaBVoFWgVaBVoFWgVaBVoFWgVaD1+zxXbgckaO2ABK0dkKC1AxK0dkCC1g5I0NoBCVr8AX/iMN3SnhH9ZQAAAABJRU5ErkJggg=="/>
@@ -51,551 +50,551 @@ SOFTWARE.
 <rect y="32" width="400" height="66" fill="#fff"/>
 <path d="M0 97h400" stroke="#e1e9ea"/>
 <use href="#dxcc-291" x="8" y="39"><title>États-Unis</title></use>
-<text x="39" y="55" class="call">KQ4SRI</text>
+<text x="39" y="55" class="call">N8EM</text>
 <rect x="87" y="67" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="55" class="">11/12/2026</text>
-<text x="343" y="55" class="">13:53</text>
+<text x="343" y="55" class="">13:54</text>
 <text x="10" y="84" class="">17m</text>
 <text x="91" y="84" class="mode">FT8</text>
-<text x="177" y="84" class="report rx">RX -11</text>
-<text x="290" y="84" class="report tx">TX -15</text>
+<text x="177" y="84" class="report rx">RX -06</text>
+<text x="290" y="84" class="report tx">TX -12</text>
 <rect y="98" width="400" height="66" fill="#f4f8f8"/>
 <path d="M0 163h400" stroke="#e1e9ea"/>
-<use href="#dxcc-336" x="8" y="105"><title>Israël</title></use>
-<text x="39" y="121" class="call">4X9X</text>
+<use href="#dxcc-291" x="8" y="105"><title>États-Unis</title></use>
+<text x="39" y="121" class="call">KQ4SRI</text>
 <rect x="87" y="133" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="121" class="">11/12/2026</text>
-<text x="343" y="121" class="">13:13</text>
+<text x="343" y="121" class="">13:53</text>
 <text x="10" y="150" class="">17m</text>
 <text x="91" y="150" class="mode">FT8</text>
-<text x="177" y="150" class="report rx">RX -18</text>
-<text x="290" y="150" class="report tx">TX -11</text>
+<text x="177" y="150" class="report rx">RX -11</text>
+<text x="290" y="150" class="report tx">TX -15</text>
 <rect y="164" width="400" height="66" fill="#fff"/>
 <path d="M0 229h400" stroke="#e1e9ea"/>
-<use href="#dxcc-291" x="8" y="171"><title>États-Unis</title></use>
-<text x="39" y="187" class="call">KC3NOH</text>
+<use href="#dxcc-336" x="8" y="171"><title>Israël</title></use>
+<text x="39" y="187" class="call">4X9X</text>
 <rect x="87" y="199" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="187" class="">11/12/2026</text>
-<text x="343" y="187" class="">13:03</text>
+<text x="343" y="187" class="">13:13</text>
 <text x="10" y="216" class="">17m</text>
 <text x="91" y="216" class="mode">FT8</text>
-<text x="177" y="216" class="report rx">RX +01</text>
-<text x="290" y="216" class="report tx">TX -15</text>
+<text x="177" y="216" class="report rx">RX -18</text>
+<text x="290" y="216" class="report tx">TX -11</text>
 <rect y="230" width="400" height="66" fill="#f4f8f8"/>
 <path d="M0 295h400" stroke="#e1e9ea"/>
 <use href="#dxcc-291" x="8" y="237"><title>États-Unis</title></use>
-<text x="39" y="253" class="call">W4JUU</text>
+<text x="39" y="253" class="call">KC3NOH</text>
 <rect x="87" y="265" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="253" class="">11/12/2026</text>
-<text x="343" y="253" class="">12:37</text>
+<text x="343" y="253" class="">13:03</text>
 <text x="10" y="282" class="">17m</text>
 <text x="91" y="282" class="mode">FT8</text>
-<text x="177" y="282" class="report rx">RX -09</text>
-<text x="290" y="282" class="report tx">TX -10</text>
+<text x="177" y="282" class="report rx">RX +01</text>
+<text x="290" y="282" class="report tx">TX -15</text>
 <rect y="296" width="400" height="66" fill="#fff"/>
 <path d="M0 361h400" stroke="#e1e9ea"/>
 <use href="#dxcc-291" x="8" y="303"><title>États-Unis</title></use>
-<text x="39" y="319" class="call">KK6ZXH</text>
+<text x="39" y="319" class="call">W4JUU</text>
 <rect x="87" y="331" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="319" class="">11/12/2026</text>
-<text x="343" y="319" class="">12:36</text>
+<text x="343" y="319" class="">12:37</text>
 <text x="10" y="348" class="">17m</text>
 <text x="91" y="348" class="mode">FT8</text>
 <text x="177" y="348" class="report rx">RX -09</text>
-<text x="290" y="348" class="report tx">TX -07</text>
+<text x="290" y="348" class="report tx">TX -10</text>
 <rect y="362" width="400" height="66" fill="#f4f8f8"/>
 <path d="M0 427h400" stroke="#e1e9ea"/>
 <use href="#dxcc-291" x="8" y="369"><title>États-Unis</title></use>
-<text x="39" y="385" class="call">W4ZGH</text>
+<text x="39" y="385" class="call">KK6ZXH</text>
 <rect x="87" y="397" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="385" class="">11/12/2026</text>
-<text x="343" y="385" class="">12:19</text>
+<text x="343" y="385" class="">12:36</text>
 <text x="10" y="414" class="">17m</text>
 <text x="91" y="414" class="mode">FT8</text>
-<text x="177" y="414" class="report rx">RX -07</text>
-<text x="290" y="414" class="report tx">TX -18</text>
+<text x="177" y="414" class="report rx">RX -09</text>
+<text x="290" y="414" class="report tx">TX -07</text>
 <rect y="428" width="400" height="66" fill="#fff"/>
 <path d="M0 493h400" stroke="#e1e9ea"/>
 <use href="#dxcc-291" x="8" y="435"><title>États-Unis</title></use>
-<text x="39" y="451" class="call">AC4BV</text>
+<text x="39" y="451" class="call">W4ZGH</text>
 <rect x="87" y="463" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="451" class="">11/12/2026</text>
-<text x="343" y="451" class="">11:59</text>
+<text x="343" y="451" class="">12:19</text>
 <text x="10" y="480" class="">17m</text>
 <text x="91" y="480" class="mode">FT8</text>
 <text x="177" y="480" class="report rx">RX -07</text>
-<text x="290" y="480" class="report tx">TX -22</text>
+<text x="290" y="480" class="report tx">TX -18</text>
 <rect y="494" width="400" height="66" fill="#f4f8f8"/>
 <path d="M0 559h400" stroke="#e1e9ea"/>
-<use href="#dxcc-54" x="8" y="501"><title>Russie européenne</title></use>
-<text x="39" y="517" class="call">R85TOO</text>
+<use href="#dxcc-291" x="8" y="501"><title>États-Unis</title></use>
+<text x="39" y="517" class="call">AC4BV</text>
 <rect x="87" y="529" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="517" class="">11/12/2026</text>
-<text x="343" y="517" class="">11:35</text>
+<text x="343" y="517" class="">11:59</text>
 <text x="10" y="546" class="">17m</text>
 <text x="91" y="546" class="mode">FT8</text>
-<text x="177" y="546" class="report rx">RX -13</text>
-<text x="290" y="546" class="report tx">TX -02</text>
+<text x="177" y="546" class="report rx">RX -07</text>
+<text x="290" y="546" class="report tx">TX -22</text>
 <rect y="560" width="400" height="66" fill="#fff"/>
 <path d="M0 625h400" stroke="#e1e9ea"/>
-<use href="#dxcc-29" x="8" y="567"><title>Îles Canaries</title></use>
-<text x="39" y="583" class="call">EC8T</text>
+<use href="#dxcc-54" x="8" y="567"><title>Russie européenne</title></use>
+<text x="39" y="583" class="call">R85TOO</text>
 <rect x="87" y="595" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="583" class="">11/12/2026</text>
-<text x="343" y="583" class="">10:53</text>
+<text x="343" y="583" class="">11:35</text>
 <text x="10" y="612" class="">17m</text>
 <text x="91" y="612" class="mode">FT8</text>
-<text x="177" y="612" class="report rx">RX -01</text>
-<text x="290" y="612" class="report tx">TX -09</text>
+<text x="177" y="612" class="report rx">RX -13</text>
+<text x="290" y="612" class="report tx">TX -02</text>
 <rect y="626" width="400" height="66" fill="#f4f8f8"/>
 <path d="M0 691h400" stroke="#e1e9ea"/>
-<use href="#dxcc-446" x="8" y="633"><title>Maroc</title></use>
-<text x="39" y="649" class="call">CN8VX</text>
+<use href="#dxcc-29" x="8" y="633"><title>Îles Canaries</title></use>
+<text x="39" y="649" class="call">EC8T</text>
 <rect x="87" y="661" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="649" class="">11/12/2026</text>
-<text x="343" y="649" class="">10:38</text>
+<text x="343" y="649" class="">10:53</text>
 <text x="10" y="678" class="">17m</text>
 <text x="91" y="678" class="mode">FT8</text>
-<text x="177" y="678" class="report rx">RX -14</text>
-<text x="290" y="678" class="report tx">TX -06</text>
+<text x="177" y="678" class="report rx">RX -01</text>
+<text x="290" y="678" class="report tx">TX -09</text>
 <rect y="692" width="400" height="66" fill="#fff"/>
 <path d="M0 757h400" stroke="#e1e9ea"/>
-<use href="#dxcc-15" x="8" y="699"><title>Russie asiatique</title></use>
-<text x="39" y="715" class="call">UA9OHC</text>
+<use href="#dxcc-446" x="8" y="699"><title>Maroc</title></use>
+<text x="39" y="715" class="call">CN8VX</text>
 <rect x="87" y="727" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="715" class="">11/12/2026</text>
-<text x="343" y="715" class="">10:13</text>
+<text x="343" y="715" class="">10:38</text>
 <text x="10" y="744" class="">17m</text>
 <text x="91" y="744" class="mode">FT8</text>
-<text x="177" y="744" class="report rx">RX -22</text>
-<text x="290" y="744" class="report tx">TX -14</text>
+<text x="177" y="744" class="report rx">RX -14</text>
+<text x="290" y="744" class="report tx">TX -06</text>
 <rect y="758" width="400" height="66" fill="#f4f8f8"/>
 <path d="M0 823h400" stroke="#e1e9ea"/>
-<use href="#dxcc-291" x="8" y="765"><title>États-Unis</title></use>
-<text x="39" y="781" class="call">KB2GCG</text>
+<use href="#dxcc-15" x="8" y="765"><title>Russie asiatique</title></use>
+<text x="39" y="781" class="call">UA9OHC</text>
 <rect x="87" y="793" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="781" class="">11/12/2026</text>
-<text x="343" y="781" class="">03:08</text>
-<text x="10" y="810" class="">40m</text>
-<text x="91" y="810" class="mode">FT4</text>
-<text x="177" y="810" class="report rx">RX -09</text>
-<text x="290" y="810" class="report tx">TX +03</text>
+<text x="343" y="781" class="">10:13</text>
+<text x="10" y="810" class="">17m</text>
+<text x="91" y="810" class="mode">FT8</text>
+<text x="177" y="810" class="report rx">RX -22</text>
+<text x="290" y="810" class="report tx">TX -14</text>
 <rect y="824" width="400" height="66" fill="#fff"/>
 <path d="M0 889h400" stroke="#e1e9ea"/>
 <use href="#dxcc-291" x="8" y="831"><title>États-Unis</title></use>
-<text x="39" y="847" class="call">K1JX</text>
+<text x="39" y="847" class="call">KB2GCG</text>
 <rect x="87" y="859" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="847" class="">11/12/2026</text>
-<text x="343" y="847" class="">02:35</text>
+<text x="343" y="847" class="">03:08</text>
 <text x="10" y="876" class="">40m</text>
 <text x="91" y="876" class="mode">FT4</text>
-<text x="177" y="876" class="report rx">RX -12</text>
-<text x="290" y="876" class="report tx">TX -03</text>
+<text x="177" y="876" class="report rx">RX -09</text>
+<text x="290" y="876" class="report tx">TX +03</text>
 <rect y="890" width="400" height="66" fill="#f4f8f8"/>
 <path d="M0 955h400" stroke="#e1e9ea"/>
-<use href="#dxcc-1" x="8" y="897"><title>Canada</title></use>
-<text x="39" y="913" class="call">VA3DWH</text>
+<use href="#dxcc-291" x="8" y="897"><title>États-Unis</title></use>
+<text x="39" y="913" class="call">K1JX</text>
 <rect x="87" y="925" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="913" class="">11/12/2026</text>
-<text x="343" y="913" class="">02:32</text>
+<text x="343" y="913" class="">02:35</text>
 <text x="10" y="942" class="">40m</text>
 <text x="91" y="942" class="mode">FT4</text>
-<text x="177" y="942" class="report rx">RX -10</text>
-<text x="290" y="942" class="report tx">TX -14</text>
+<text x="177" y="942" class="report rx">RX -12</text>
+<text x="290" y="942" class="report tx">TX -03</text>
 <rect y="956" width="400" height="66" fill="#fff"/>
 <path d="M0 1021h400" stroke="#e1e9ea"/>
-<use href="#dxcc-291" x="8" y="963"><title>États-Unis</title></use>
-<text x="39" y="979" class="call">KB2TC</text>
+<use href="#dxcc-1" x="8" y="963"><title>Canada</title></use>
+<text x="39" y="979" class="call">VA3DWH</text>
 <rect x="87" y="991" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="979" class="">11/12/2026</text>
-<text x="343" y="979" class="">02:11</text>
+<text x="343" y="979" class="">02:32</text>
 <text x="10" y="1008" class="">40m</text>
 <text x="91" y="1008" class="mode">FT4</text>
-<text x="177" y="1008" class="report rx">RX -21</text>
-<text x="290" y="1008" class="report tx">TX -05</text>
+<text x="177" y="1008" class="report rx">RX -10</text>
+<text x="290" y="1008" class="report tx">TX -14</text>
 <rect y="1022" width="400" height="66" fill="#f4f8f8"/>
 <path d="M0 1087h400" stroke="#e1e9ea"/>
 <use href="#dxcc-291" x="8" y="1029"><title>États-Unis</title></use>
-<text x="39" y="1045" class="call">WW5A</text>
+<text x="39" y="1045" class="call">KB2TC</text>
 <rect x="87" y="1057" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="1045" class="">11/12/2026</text>
-<text x="343" y="1045" class="">01:50</text>
+<text x="343" y="1045" class="">02:11</text>
 <text x="10" y="1074" class="">40m</text>
 <text x="91" y="1074" class="mode">FT4</text>
-<text x="177" y="1074" class="report rx">RX -03</text>
-<text x="290" y="1074" class="report tx">TX +01</text>
+<text x="177" y="1074" class="report rx">RX -21</text>
+<text x="290" y="1074" class="report tx">TX -05</text>
 <rect y="1088" width="400" height="66" fill="#fff"/>
 <path d="M0 1153h400" stroke="#e1e9ea"/>
-<use href="#dxcc-29" x="8" y="1095"><title>Îles Canaries</title></use>
-<text x="39" y="1111" class="call">EA8TN</text>
+<use href="#dxcc-291" x="8" y="1095"><title>États-Unis</title></use>
+<text x="39" y="1111" class="call">WW5A</text>
 <rect x="87" y="1123" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="1111" class="">11/12/2026</text>
-<text x="343" y="1111" class="">01:44</text>
+<text x="343" y="1111" class="">01:50</text>
 <text x="10" y="1140" class="">40m</text>
 <text x="91" y="1140" class="mode">FT4</text>
-<text x="177" y="1140" class="report rx">RX -16</text>
-<text x="290" y="1140" class="report tx">TX +03</text>
+<text x="177" y="1140" class="report rx">RX -03</text>
+<text x="290" y="1140" class="report tx">TX +01</text>
 <rect y="1154" width="400" height="66" fill="#f4f8f8"/>
 <path d="M0 1219h400" stroke="#e1e9ea"/>
-<use href="#dxcc-1" x="8" y="1161"><title>Canada</title></use>
-<text x="39" y="1177" class="call">VE3HZ</text>
+<use href="#dxcc-29" x="8" y="1161"><title>Îles Canaries</title></use>
+<text x="39" y="1177" class="call">EA8TN</text>
 <rect x="87" y="1189" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="1177" class="">11/12/2026</text>
-<text x="343" y="1177" class="">01:38</text>
+<text x="343" y="1177" class="">01:44</text>
 <text x="10" y="1206" class="">40m</text>
 <text x="91" y="1206" class="mode">FT4</text>
-<text x="177" y="1206" class="report rx">RX -19</text>
-<text x="290" y="1206" class="report tx">TX -07</text>
+<text x="177" y="1206" class="report rx">RX -16</text>
+<text x="290" y="1206" class="report tx">TX +03</text>
 <rect y="1220" width="400" height="66" fill="#fff"/>
 <path d="M0 1285h400" stroke="#e1e9ea"/>
-<use href="#dxcc-291" x="8" y="1227"><title>États-Unis</title></use>
-<text x="39" y="1243" class="call">W1VIV</text>
+<use href="#dxcc-1" x="8" y="1227"><title>Canada</title></use>
+<text x="39" y="1243" class="call">VE3HZ</text>
 <rect x="87" y="1255" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="1243" class="">11/12/2026</text>
-<text x="343" y="1243" class="">01:37</text>
+<text x="343" y="1243" class="">01:38</text>
 <text x="10" y="1272" class="">40m</text>
 <text x="91" y="1272" class="mode">FT4</text>
-<text x="177" y="1272" class="report rx">RX -15</text>
-<text x="290" y="1272" class="report tx">TX -08</text>
+<text x="177" y="1272" class="report rx">RX -19</text>
+<text x="290" y="1272" class="report tx">TX -07</text>
 <rect y="1286" width="400" height="66" fill="#f4f8f8"/>
 <path d="M0 1351h400" stroke="#e1e9ea"/>
 <use href="#dxcc-291" x="8" y="1293"><title>États-Unis</title></use>
-<text x="39" y="1309" class="call">KK2DOG</text>
+<text x="39" y="1309" class="call">W1VIV</text>
 <rect x="87" y="1321" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="1309" class="">11/12/2026</text>
-<text x="343" y="1309" class="">01:28</text>
+<text x="343" y="1309" class="">01:37</text>
 <text x="10" y="1338" class="">40m</text>
 <text x="91" y="1338" class="mode">FT4</text>
 <text x="177" y="1338" class="report rx">RX -15</text>
-<text x="290" y="1338" class="report tx">TX -15</text>
+<text x="290" y="1338" class="report tx">TX -08</text>
 <rect y="1352" width="400" height="66" fill="#fff"/>
 <path d="M0 1417h400" stroke="#e1e9ea"/>
 <use href="#dxcc-291" x="8" y="1359"><title>États-Unis</title></use>
-<text x="39" y="1375" class="call">KN6VTC</text>
+<text x="39" y="1375" class="call">KK2DOG</text>
 <rect x="87" y="1387" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="1375" class="">11/12/2026</text>
-<text x="343" y="1375" class="">01:08</text>
+<text x="343" y="1375" class="">01:28</text>
 <text x="10" y="1404" class="">40m</text>
 <text x="91" y="1404" class="mode">FT4</text>
-<text x="177" y="1404" class="report rx">RX -06</text>
-<text x="290" y="1404" class="report tx">TX +03</text>
+<text x="177" y="1404" class="report rx">RX -15</text>
+<text x="290" y="1404" class="report tx">TX -15</text>
 <rect y="1418" width="400" height="66" fill="#f4f8f8"/>
 <path d="M0 1483h400" stroke="#e1e9ea"/>
 <use href="#dxcc-291" x="8" y="1425"><title>États-Unis</title></use>
-<text x="39" y="1441" class="call">N3QE</text>
+<text x="39" y="1441" class="call">KN6VTC</text>
 <rect x="87" y="1453" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="1441" class="">11/12/2026</text>
-<text x="343" y="1441" class="">01:06</text>
+<text x="343" y="1441" class="">01:08</text>
 <text x="10" y="1470" class="">40m</text>
 <text x="91" y="1470" class="mode">FT4</text>
-<text x="177" y="1470" class="report rx">RX -07</text>
-<text x="290" y="1470" class="report tx">TX -02</text>
+<text x="177" y="1470" class="report rx">RX -06</text>
+<text x="290" y="1470" class="report tx">TX +03</text>
 <rect y="1484" width="400" height="66" fill="#fff"/>
 <path d="M0 1549h400" stroke="#e1e9ea"/>
 <use href="#dxcc-291" x="8" y="1491"><title>États-Unis</title></use>
-<text x="39" y="1507" class="call">W3KXR</text>
+<text x="39" y="1507" class="call">N3QE</text>
 <rect x="87" y="1519" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="1507" class="">11/12/2026</text>
-<text x="343" y="1507" class="">00:46</text>
+<text x="343" y="1507" class="">01:06</text>
 <text x="10" y="1536" class="">40m</text>
 <text x="91" y="1536" class="mode">FT4</text>
 <text x="177" y="1536" class="report rx">RX -07</text>
-<text x="290" y="1536" class="report tx">TX -12</text>
+<text x="290" y="1536" class="report tx">TX -02</text>
 <rect y="1550" width="400" height="66" fill="#f4f8f8"/>
 <path d="M0 1615h400" stroke="#e1e9ea"/>
 <use href="#dxcc-291" x="8" y="1557"><title>États-Unis</title></use>
-<text x="39" y="1573" class="call">KN4YT</text>
+<text x="39" y="1573" class="call">W3KXR</text>
 <rect x="87" y="1585" width="50" height="23" rx="5" fill="#e4f1ed"/>
-<text x="211" y="1573" class="">10/12/2026</text>
-<text x="343" y="1573" class="">23:55</text>
+<text x="211" y="1573" class="">11/12/2026</text>
+<text x="343" y="1573" class="">00:46</text>
 <text x="10" y="1602" class="">40m</text>
 <text x="91" y="1602" class="mode">FT4</text>
-<text x="177" y="1602" class="report rx">RX -08</text>
-<text x="290" y="1602" class="report tx">TX -03</text>
+<text x="177" y="1602" class="report rx">RX -07</text>
+<text x="290" y="1602" class="report tx">TX -12</text>
 <rect y="1616" width="400" height="66" fill="#fff"/>
 <path d="M0 1681h400" stroke="#e1e9ea"/>
 <use href="#dxcc-291" x="8" y="1623"><title>États-Unis</title></use>
-<text x="39" y="1639" class="call">KB2ELA</text>
+<text x="39" y="1639" class="call">KN4YT</text>
 <rect x="87" y="1651" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="1639" class="">10/12/2026</text>
-<text x="343" y="1639" class="">23:21</text>
+<text x="343" y="1639" class="">23:55</text>
 <text x="10" y="1668" class="">40m</text>
 <text x="91" y="1668" class="mode">FT4</text>
-<text x="177" y="1668" class="report rx">RX -15</text>
-<text x="290" y="1668" class="report tx">TX -06</text>
+<text x="177" y="1668" class="report rx">RX -08</text>
+<text x="290" y="1668" class="report tx">TX -03</text>
 <rect y="1682" width="400" height="66" fill="#f4f8f8"/>
 <path d="M0 1747h400" stroke="#e1e9ea"/>
-<use href="#dxcc-202" x="8" y="1689"><title>Porto Rico</title></use>
-<text x="39" y="1705" class="call">KP4NIN</text>
+<use href="#dxcc-291" x="8" y="1689"><title>États-Unis</title></use>
+<text x="39" y="1705" class="call">KB2ELA</text>
 <rect x="87" y="1717" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="1705" class="">10/12/2026</text>
-<text x="343" y="1705" class="">22:54</text>
+<text x="343" y="1705" class="">23:21</text>
 <text x="10" y="1734" class="">40m</text>
-<text x="91" y="1734" class="mode">FT8</text>
-<text x="177" y="1734" class="report rx">RX -16</text>
-<text x="290" y="1734" class="report tx">TX -11</text>
+<text x="91" y="1734" class="mode">FT4</text>
+<text x="177" y="1734" class="report rx">RX -15</text>
+<text x="290" y="1734" class="report tx">TX -06</text>
 <rect y="1748" width="400" height="66" fill="#fff"/>
 <path d="M0 1813h400" stroke="#e1e9ea"/>
-<use href="#dxcc-54" x="8" y="1755"><title>Russie européenne</title></use>
-<text x="39" y="1771" class="call">R85TOO</text>
+<use href="#dxcc-202" x="8" y="1755"><title>Porto Rico</title></use>
+<text x="39" y="1771" class="call">KP4NIN</text>
 <rect x="87" y="1783" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="1771" class="">10/12/2026</text>
-<text x="343" y="1771" class="">05:27</text>
+<text x="343" y="1771" class="">22:54</text>
 <text x="10" y="1800" class="">40m</text>
 <text x="91" y="1800" class="mode">FT8</text>
-<text x="177" y="1800" class="report rx">RX -15</text>
-<text x="290" y="1800" class="report tx">TX -03</text>
+<text x="177" y="1800" class="report rx">RX -16</text>
+<text x="290" y="1800" class="report tx">TX -11</text>
 <rect y="1814" width="400" height="66" fill="#f4f8f8"/>
 <path d="M0 1879h400" stroke="#e1e9ea"/>
-<use href="#dxcc-1" x="8" y="1821"><title>Canada</title></use>
-<text x="39" y="1837" class="call">VE2OPC</text>
+<use href="#dxcc-54" x="8" y="1821"><title>Russie européenne</title></use>
+<text x="39" y="1837" class="call">R85TOO</text>
 <rect x="87" y="1849" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="1837" class="">10/12/2026</text>
-<text x="343" y="1837" class="">04:35</text>
+<text x="343" y="1837" class="">05:27</text>
 <text x="10" y="1866" class="">40m</text>
 <text x="91" y="1866" class="mode">FT8</text>
-<text x="177" y="1866" class="report rx">RX -20</text>
-<text x="290" y="1866" class="report tx">TX -20</text>
+<text x="177" y="1866" class="report rx">RX -15</text>
+<text x="290" y="1866" class="report tx">TX -03</text>
 <rect y="1880" width="400" height="66" fill="#fff"/>
 <path d="M0 1945h400" stroke="#e1e9ea"/>
-<use href="#dxcc-116" x="8" y="1887"><title>Colombie</title></use>
-<text x="39" y="1903" class="call">HK4K</text>
+<use href="#dxcc-1" x="8" y="1887"><title>Canada</title></use>
+<text x="39" y="1903" class="call">VE2OPC</text>
 <rect x="87" y="1915" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="1903" class="">10/12/2026</text>
-<text x="343" y="1903" class="">03:50</text>
+<text x="343" y="1903" class="">04:35</text>
 <text x="10" y="1932" class="">40m</text>
 <text x="91" y="1932" class="mode">FT8</text>
-<text x="177" y="1932" class="report rx">RX -15</text>
-<text x="290" y="1932" class="report tx">TX -02</text>
+<text x="177" y="1932" class="report rx">RX -20</text>
+<text x="290" y="1932" class="report tx">TX -20</text>
 <rect y="1946" width="400" height="66" fill="#f4f8f8"/>
 <path d="M0 2011h400" stroke="#e1e9ea"/>
-<use href="#dxcc-291" x="8" y="1953"><title>États-Unis</title></use>
-<text x="39" y="1969" class="call">N2UJZ</text>
+<use href="#dxcc-116" x="8" y="1953"><title>Colombie</title></use>
+<text x="39" y="1969" class="call">HK4K</text>
 <rect x="87" y="1981" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="1969" class="">10/12/2026</text>
-<text x="343" y="1969" class="">02:58</text>
+<text x="343" y="1969" class="">03:50</text>
 <text x="10" y="1998" class="">40m</text>
 <text x="91" y="1998" class="mode">FT8</text>
-<text x="177" y="1998" class="report rx">RX -17</text>
-<text x="290" y="1998" class="report tx">TX -09</text>
+<text x="177" y="1998" class="report rx">RX -15</text>
+<text x="290" y="1998" class="report tx">TX -02</text>
 <rect y="2012" width="400" height="66" fill="#fff"/>
 <path d="M0 2077h400" stroke="#e1e9ea"/>
-<use href="#dxcc-116" x="8" y="2019"><title>Colombie</title></use>
-<text x="39" y="2035" class="call">HJ4MMO</text>
+<use href="#dxcc-291" x="8" y="2019"><title>États-Unis</title></use>
+<text x="39" y="2035" class="call">N2UJZ</text>
 <rect x="87" y="2047" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="2035" class="">10/12/2026</text>
-<text x="343" y="2035" class="">02:31</text>
+<text x="343" y="2035" class="">02:58</text>
 <text x="10" y="2064" class="">40m</text>
 <text x="91" y="2064" class="mode">FT8</text>
-<text x="177" y="2064" class="report rx">RX -16</text>
-<text x="290" y="2064" class="report tx">TX -05</text>
+<text x="177" y="2064" class="report rx">RX -17</text>
+<text x="290" y="2064" class="report tx">TX -09</text>
 <rect y="2078" width="400" height="66" fill="#f4f8f8"/>
 <path d="M0 2143h400" stroke="#e1e9ea"/>
-<use href="#dxcc-72" x="8" y="2085"><title>République dominicaine</title></use>
-<text x="39" y="2101" class="call">HI6AV</text>
+<use href="#dxcc-116" x="8" y="2085"><title>Colombie</title></use>
+<text x="39" y="2101" class="call">HJ4MMO</text>
 <rect x="87" y="2113" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="2101" class="">10/12/2026</text>
-<text x="343" y="2101" class="">02:28</text>
+<text x="343" y="2101" class="">02:31</text>
 <text x="10" y="2130" class="">40m</text>
 <text x="91" y="2130" class="mode">FT8</text>
-<text x="177" y="2130" class="report rx">RX -18</text>
-<text x="290" y="2130" class="report tx">TX -03</text>
+<text x="177" y="2130" class="report rx">RX -16</text>
+<text x="290" y="2130" class="report tx">TX -05</text>
 <rect y="2144" width="400" height="66" fill="#fff"/>
 <path d="M0 2209h400" stroke="#e1e9ea"/>
-<use href="#dxcc-291" x="8" y="2151"><title>États-Unis</title></use>
-<text x="39" y="2167" class="call">W9XY</text>
+<use href="#dxcc-72" x="8" y="2151"><title>République dominicaine</title></use>
+<text x="39" y="2167" class="call">HI6AV</text>
 <rect x="87" y="2179" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="2167" class="">10/12/2026</text>
-<text x="343" y="2167" class="">01:09</text>
+<text x="343" y="2167" class="">02:28</text>
 <text x="10" y="2196" class="">40m</text>
 <text x="91" y="2196" class="mode">FT8</text>
-<text x="177" y="2196" class="report rx">RX -21</text>
-<text x="290" y="2196" class="report tx">TX -09</text>
+<text x="177" y="2196" class="report rx">RX -18</text>
+<text x="290" y="2196" class="report tx">TX -03</text>
 <rect y="2210" width="400" height="66" fill="#f4f8f8"/>
 <path d="M0 2275h400" stroke="#e1e9ea"/>
-<use href="#dxcc-390" x="8" y="2217"><title>Turquie asiatique</title></use>
-<text x="39" y="2233" class="call">YM7KK</text>
+<use href="#dxcc-291" x="8" y="2217"><title>États-Unis</title></use>
+<text x="39" y="2233" class="call">W9XY</text>
 <rect x="87" y="2245" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="2233" class="">10/12/2026</text>
-<text x="343" y="2233" class="">00:57</text>
+<text x="343" y="2233" class="">01:09</text>
 <text x="10" y="2262" class="">40m</text>
 <text x="91" y="2262" class="mode">FT8</text>
-<text x="177" y="2262" class="report rx">RX -13</text>
-<text x="290" y="2262" class="report tx">TX -12</text>
+<text x="177" y="2262" class="report rx">RX -21</text>
+<text x="290" y="2262" class="report tx">TX -09</text>
 <rect y="2276" width="400" height="66" fill="#fff"/>
 <path d="M0 2341h400" stroke="#e1e9ea"/>
-<use href="#dxcc-262" x="8" y="2283"><title>Tadjikistan</title></use>
-<text x="39" y="2299" class="call">EY8CW</text>
+<use href="#dxcc-390" x="8" y="2283"><title>Turquie asiatique</title></use>
+<text x="39" y="2299" class="call">YM7KK</text>
 <rect x="87" y="2311" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="2299" class="">10/12/2026</text>
-<text x="343" y="2299" class="">00:32</text>
+<text x="343" y="2299" class="">00:57</text>
 <text x="10" y="2328" class="">40m</text>
 <text x="91" y="2328" class="mode">FT8</text>
-<text x="177" y="2328" class="report rx">RX -12</text>
-<text x="290" y="2328" class="report tx">TX -11</text>
+<text x="177" y="2328" class="report rx">RX -13</text>
+<text x="290" y="2328" class="report tx">TX -12</text>
 <rect y="2342" width="400" height="66" fill="#f4f8f8"/>
 <path d="M0 2407h400" stroke="#e1e9ea"/>
-<use href="#dxcc-291" x="8" y="2349"><title>États-Unis</title></use>
-<text x="39" y="2365" class="call">KE4IHI</text>
+<use href="#dxcc-262" x="8" y="2349"><title>Tadjikistan</title></use>
+<text x="39" y="2365" class="call">EY8CW</text>
 <rect x="87" y="2377" width="50" height="23" rx="5" fill="#e4f1ed"/>
-<text x="211" y="2365" class="">09/12/2026</text>
-<text x="343" y="2365" class="">23:49</text>
+<text x="211" y="2365" class="">10/12/2026</text>
+<text x="343" y="2365" class="">00:32</text>
 <text x="10" y="2394" class="">40m</text>
 <text x="91" y="2394" class="mode">FT8</text>
-<text x="177" y="2394" class="report rx">RX -13</text>
-<text x="290" y="2394" class="report tx">TX -10</text>
+<text x="177" y="2394" class="report rx">RX -12</text>
+<text x="290" y="2394" class="report tx">TX -11</text>
 <rect y="2408" width="400" height="66" fill="#fff"/>
 <path d="M0 2473h400" stroke="#e1e9ea"/>
-<use href="#dxcc-378" x="8" y="2415"><title>Arabie saoudite</title></use>
-<text x="39" y="2431" class="call">HZ1YJ</text>
+<use href="#dxcc-291" x="8" y="2415"><title>États-Unis</title></use>
+<text x="39" y="2431" class="call">KE4IHI</text>
 <rect x="87" y="2443" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="2431" class="">09/12/2026</text>
-<text x="343" y="2431" class="">23:36</text>
+<text x="343" y="2431" class="">23:49</text>
 <text x="10" y="2460" class="">40m</text>
 <text x="91" y="2460" class="mode">FT8</text>
-<text x="177" y="2460" class="report rx">RX -18</text>
-<text x="290" y="2460" class="report tx">TX -20</text>
+<text x="177" y="2460" class="report rx">RX -13</text>
+<text x="290" y="2460" class="report tx">TX -10</text>
 <rect y="2474" width="400" height="66" fill="#f4f8f8"/>
 <path d="M0 2539h400" stroke="#e1e9ea"/>
-<use href="#dxcc-108" x="8" y="2481"><title>Brésil</title></use>
-<text x="39" y="2497" class="call">PW8BR</text>
+<use href="#dxcc-378" x="8" y="2481"><title>Arabie saoudite</title></use>
+<text x="39" y="2497" class="call">HZ1YJ</text>
 <rect x="87" y="2509" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="2497" class="">09/12/2026</text>
-<text x="343" y="2497" class="">22:26</text>
+<text x="343" y="2497" class="">23:36</text>
 <text x="10" y="2526" class="">40m</text>
 <text x="91" y="2526" class="mode">FT8</text>
-<text x="177" y="2526" class="report rx">RX -24</text>
-<text x="290" y="2526" class="report tx">TX -07</text>
+<text x="177" y="2526" class="report rx">RX -18</text>
+<text x="290" y="2526" class="report tx">TX -20</text>
 <rect y="2540" width="400" height="66" fill="#fff"/>
 <path d="M0 2605h400" stroke="#e1e9ea"/>
-<use href="#dxcc-339" x="8" y="2547"><title>Japon</title></use>
-<text x="39" y="2563" class="call">JL1HHL</text>
+<use href="#dxcc-108" x="8" y="2547"><title>Brésil</title></use>
+<text x="39" y="2563" class="call">PW8BR</text>
 <rect x="87" y="2575" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="2563" class="">09/12/2026</text>
-<text x="343" y="2563" class="">20:39</text>
+<text x="343" y="2563" class="">22:26</text>
 <text x="10" y="2592" class="">40m</text>
 <text x="91" y="2592" class="mode">FT8</text>
-<text x="177" y="2592" class="report rx">RX -12</text>
-<text x="290" y="2592" class="report tx">TX -18</text>
+<text x="177" y="2592" class="report rx">RX -24</text>
+<text x="290" y="2592" class="report tx">TX -07</text>
 <rect y="2606" width="400" height="66" fill="#f4f8f8"/>
 <path d="M0 2671h400" stroke="#e1e9ea"/>
 <use href="#dxcc-339" x="8" y="2613"><title>Japon</title></use>
-<text x="39" y="2629" class="call">JA5XAE</text>
+<text x="39" y="2629" class="call">JL1HHL</text>
 <rect x="87" y="2641" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="2629" class="">09/12/2026</text>
-<text x="343" y="2629" class="">20:31</text>
+<text x="343" y="2629" class="">20:39</text>
 <text x="10" y="2658" class="">40m</text>
 <text x="91" y="2658" class="mode">FT8</text>
 <text x="177" y="2658" class="report rx">RX -12</text>
-<text x="290" y="2658" class="report tx">TX -04</text>
+<text x="290" y="2658" class="report tx">TX -18</text>
 <rect y="2672" width="400" height="66" fill="#fff"/>
 <path d="M0 2737h400" stroke="#e1e9ea"/>
-<use href="#dxcc-291" x="8" y="2679"><title>États-Unis</title></use>
-<text x="39" y="2695" class="call">N5LPT</text>
+<use href="#dxcc-339" x="8" y="2679"><title>Japon</title></use>
+<text x="39" y="2695" class="call">JA5XAE</text>
 <rect x="87" y="2707" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="2695" class="">09/12/2026</text>
-<text x="343" y="2695" class="">16:03</text>
-<text x="10" y="2724" class="">15m</text>
+<text x="343" y="2695" class="">20:31</text>
+<text x="10" y="2724" class="">40m</text>
 <text x="91" y="2724" class="mode">FT8</text>
-<text x="177" y="2724" class="report rx">RX -25</text>
-<text x="290" y="2724" class="report tx">TX -13</text>
+<text x="177" y="2724" class="report rx">RX -12</text>
+<text x="290" y="2724" class="report tx">TX -04</text>
 <rect y="2738" width="400" height="66" fill="#f4f8f8"/>
 <path d="M0 2803h400" stroke="#e1e9ea"/>
 <use href="#dxcc-291" x="8" y="2745"><title>États-Unis</title></use>
-<text x="39" y="2761" class="call">KB8CMW</text>
+<text x="39" y="2761" class="call">N5LPT</text>
 <rect x="87" y="2773" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="2761" class="">09/12/2026</text>
-<text x="343" y="2761" class="">15:33</text>
+<text x="343" y="2761" class="">16:03</text>
 <text x="10" y="2790" class="">15m</text>
 <text x="91" y="2790" class="mode">FT8</text>
-<text x="177" y="2790" class="report rx">RX -09</text>
-<text x="290" y="2790" class="report tx">TX -18</text>
+<text x="177" y="2790" class="report rx">RX -25</text>
+<text x="290" y="2790" class="report tx">TX -13</text>
 <rect y="2804" width="400" height="66" fill="#fff"/>
 <path d="M0 2869h400" stroke="#e1e9ea"/>
 <use href="#dxcc-291" x="8" y="2811"><title>États-Unis</title></use>
-<text x="39" y="2827" class="call">KN4ODS</text>
+<text x="39" y="2827" class="call">KB8CMW</text>
 <rect x="87" y="2839" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="2827" class="">09/12/2026</text>
-<text x="343" y="2827" class="">15:04</text>
+<text x="343" y="2827" class="">15:33</text>
 <text x="10" y="2856" class="">15m</text>
 <text x="91" y="2856" class="mode">FT8</text>
-<text x="177" y="2856" class="report rx">RX -12</text>
-<text x="290" y="2856" class="report tx">TX -08</text>
+<text x="177" y="2856" class="report rx">RX -09</text>
+<text x="290" y="2856" class="report tx">TX -18</text>
 <rect y="2870" width="400" height="66" fill="#f4f8f8"/>
 <path d="M0 2935h400" stroke="#e1e9ea"/>
-<use href="#dxcc-387" x="8" y="2877"><title>Thaïlande</title></use>
-<text x="39" y="2893" class="call">HS0ZET</text>
+<use href="#dxcc-291" x="8" y="2877"><title>États-Unis</title></use>
+<text x="39" y="2893" class="call">KN4ODS</text>
 <rect x="87" y="2905" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="2893" class="">09/12/2026</text>
-<text x="343" y="2893" class="">12:39</text>
+<text x="343" y="2893" class="">15:04</text>
 <text x="10" y="2922" class="">15m</text>
 <text x="91" y="2922" class="mode">FT8</text>
 <text x="177" y="2922" class="report rx">RX -12</text>
-<text x="290" y="2922" class="report tx">TX -03</text>
+<text x="290" y="2922" class="report tx">TX -08</text>
 <rect y="2936" width="400" height="66" fill="#fff"/>
 <path d="M0 3001h400" stroke="#e1e9ea"/>
-<use href="#dxcc-291" x="8" y="2943"><title>États-Unis</title></use>
-<text x="39" y="2959" class="call">K3JGJ</text>
+<use href="#dxcc-387" x="8" y="2943"><title>Thaïlande</title></use>
+<text x="39" y="2959" class="call">HS0ZET</text>
 <rect x="87" y="2971" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="2959" class="">09/12/2026</text>
-<text x="343" y="2959" class="">12:26</text>
+<text x="343" y="2959" class="">12:39</text>
 <text x="10" y="2988" class="">15m</text>
 <text x="91" y="2988" class="mode">FT8</text>
-<text x="177" y="2988" class="report rx">RX +00</text>
-<text x="290" y="2988" class="report tx">TX -08</text>
+<text x="177" y="2988" class="report rx">RX -12</text>
+<text x="290" y="2988" class="report tx">TX -03</text>
 <rect y="3002" width="400" height="66" fill="#f4f8f8"/>
 <path d="M0 3067h400" stroke="#e1e9ea"/>
-<use href="#dxcc-29" x="8" y="3009"><title>Îles Canaries</title></use>
-<text x="39" y="3025" class="call">EA8/DH2JD</text>
+<use href="#dxcc-291" x="8" y="3009"><title>États-Unis</title></use>
+<text x="39" y="3025" class="call">K3JGJ</text>
 <rect x="87" y="3037" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="3025" class="">09/12/2026</text>
-<text x="343" y="3025" class="">12:22</text>
+<text x="343" y="3025" class="">12:26</text>
 <text x="10" y="3054" class="">15m</text>
 <text x="91" y="3054" class="mode">FT8</text>
-<text x="177" y="3054" class="report rx">RX -08</text>
-<text x="290" y="3054" class="report tx">TX -15</text>
+<text x="177" y="3054" class="report rx">RX +00</text>
+<text x="290" y="3054" class="report tx">TX -08</text>
 <rect y="3068" width="400" height="66" fill="#fff"/>
 <path d="M0 3133h400" stroke="#e1e9ea"/>
-<use href="#dxcc-1" x="8" y="3075"><title>Canada</title></use>
-<text x="39" y="3091" class="call">XJ1M</text>
+<use href="#dxcc-29" x="8" y="3075"><title>Îles Canaries</title></use>
+<text x="39" y="3091" class="call">EA8/DH2JD</text>
 <rect x="87" y="3103" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="3091" class="">09/12/2026</text>
-<text x="343" y="3091" class="">11:23</text>
+<text x="343" y="3091" class="">12:22</text>
 <text x="10" y="3120" class="">15m</text>
 <text x="91" y="3120" class="mode">FT8</text>
-<text x="177" y="3120" class="report rx">RX -18</text>
-<text x="290" y="3120" class="report tx">TX -12</text>
+<text x="177" y="3120" class="report rx">RX -08</text>
+<text x="290" y="3120" class="report tx">TX -15</text>
 <rect y="3134" width="400" height="66" fill="#f4f8f8"/>
 <path d="M0 3199h400" stroke="#e1e9ea"/>
-<use href="#dxcc-54" x="8" y="3141"><title>Russie européenne</title></use>
-<text x="39" y="3157" class="call">R85TOO</text>
+<use href="#dxcc-1" x="8" y="3141"><title>Canada</title></use>
+<text x="39" y="3157" class="call">XJ1M</text>
 <rect x="87" y="3169" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="3157" class="">09/12/2026</text>
-<text x="343" y="3157" class="">11:07</text>
+<text x="343" y="3157" class="">11:23</text>
 <text x="10" y="3186" class="">15m</text>
 <text x="91" y="3186" class="mode">FT8</text>
-<text x="177" y="3186" class="report rx">RX -12</text>
-<text x="290" y="3186" class="report tx">TX -07</text>
+<text x="177" y="3186" class="report rx">RX -18</text>
+<text x="290" y="3186" class="report tx">TX -12</text>
 <rect y="3200" width="400" height="66" fill="#fff"/>
 <path d="M0 3265h400" stroke="#e1e9ea"/>
-<use href="#dxcc-318" x="8" y="3207"><title>Chine</title></use>
-<text x="39" y="3223" class="call">BA7CK</text>
+<use href="#dxcc-54" x="8" y="3207"><title>Russie européenne</title></use>
+<text x="39" y="3223" class="call">R85TOO</text>
 <rect x="87" y="3235" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="3223" class="">09/12/2026</text>
-<text x="343" y="3223" class="">10:11</text>
+<text x="343" y="3223" class="">11:07</text>
 <text x="10" y="3252" class="">15m</text>
 <text x="91" y="3252" class="mode">FT8</text>
-<text x="177" y="3252" class="report rx">RX -07</text>
-<text x="290" y="3252" class="report tx">TX -04</text>
+<text x="177" y="3252" class="report rx">RX -12</text>
+<text x="290" y="3252" class="report tx">TX -07</text>
 <rect y="3266" width="400" height="66" fill="#f4f8f8"/>
 <path d="M0 3331h400" stroke="#e1e9ea"/>
-<use href="#dxcc-100" x="8" y="3273"><title>Argentine</title></use>
-<text x="39" y="3289" class="call">LP6E</text>
+<use href="#dxcc-318" x="8" y="3273"><title>Chine</title></use>
+<text x="39" y="3289" class="call">BA7CK</text>
 <rect x="87" y="3301" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="211" y="3289" class="">09/12/2026</text>
-<text x="343" y="3289" class="">10:07</text>
+<text x="343" y="3289" class="">10:11</text>
 <text x="10" y="3318" class="">15m</text>
 <text x="91" y="3318" class="mode">FT8</text>
-<text x="177" y="3318" class="report rx">RX -12</text>
-<text x="290" y="3318" class="report tx">TX -13</text>
+<text x="177" y="3318" class="report rx">RX -07</text>
+<text x="290" y="3318" class="report tx">TX -04</text>
 </svg>
