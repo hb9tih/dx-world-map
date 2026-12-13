@@ -62,7 +62,7 @@ SOFTWARE.
 <text x="343" y="55" class="">19:13</text>
 <text x="10" y="84" class="">80m</text>
 <text x="91" y="84" class="mode">FT8</text>
-<text x="177" y="84" class="report rx">RX —</text>
+<text x="177" y="84" class="report rx">RX -13</text>
 <text x="290" y="84" class="report tx">TX -09</text>
 <rect y="98" width="400" height="66" fill="#f4f8f8"/>
 <path d="M0 163h400" stroke="#e1e9ea"/>
