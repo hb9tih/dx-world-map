@@ -25,7 +25,6 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 </metadata>
 <defs>
-<image id="dxcc-105" width="24" height="18" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAwCAYAAAChS3wfAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAANdSURBVGhD7Zi/axRBFMf337AQLATLgMVBQLEwCIIoKqQT4oka/JXo2cWYQhQMglaKEYTIFaYJaOM1KijamNM0KjaCijaBQJTUT74n73j3nbd3F9Gdg9mBL3f53GZ35r0339mZbNPQERkkna4clKc7RwpTpg+u7D3fEndo246TMjI6FXDo8LFrAYOOTt4KWLfrLY8SgC2Vqrz/9KUlfNfObN4+Jq+XPsq3HysytPtMB288b8rar3UZ3nexYzALj18KGg/2Xr3R4hwc5lECAKEDtnMYpMdVGODk9FzA9XpUjuWoInCtMr0/89r+cWmevVCY2gGwmrh0V27cWZStw8c7+KHqVZmrNwKOQYDzFNooh/DcIpsbAJQxSp85OudxVAKmT78cGcf04SrRZxTZ2gFAVjWz9juk85+5zv+/4fbT+kiUAMD4YGoQm6BWgzVBCOaF7LIJYgBfv68EK8fl2bqs/VwPzJH51IkZ+Xz/QWFqVwDK1TM1MHTS4wgCc5Q3OJc3OILTi0dbBaxgTp7zo5NekHQgzLpxL6jQQAQAUwHlzW6P6YB3AuZaxuzqeRxBRONpAkULgJ376JjtnJYnc/0fMDvIPK730bdO/c1Oi2gm+PDRi5bYBNGhJ8+W3Ky/evMhMEdkF5yzi6kAzibIPEoA9MGQ7ZxylD5zDNTjGBCmkMexmngmaHm0ANjM97MBstfrQOzf+jtzvg/rysxtWX23XJgCE/yXG6A8zhsgq2gmaIWO2c5pNnkDZLMMaRn34rwBstUUJQDdTBCbFnCuBpggzJGrQc2Rs67Xc9aZRwkAhHL1TC3PBNFxb2ME7m2AEBBwNkHmf16F5wuTOwWw5GlmURG2Kvrh9nOjPNoqYIWMe2+C6JzHddvrvfHlcbwheivNQAQgb2OEeepxlLH3bs/cngKBa9krh6IEAOWHUyCITXBs4qZMz9aDNz49HcrjnHXlnHXmtQPj0jxXK0ztCtDzANs5CGu2Z3bgeRsjNDY7VI93CsQ82irApzcqZJiz3It794Lp9cMLD8CeXVUZJF0fPRWc3P5PZWwKqbUyAAxSaxmfkqamjF0xNZUBYJCastW3y5KyylWAQWqtDACbQmoqA8AgNWW8PUxNpQkySK2VAeBT0tRUrgIMUlPyAfgNa8CsZM98KoAAAAAASUVORK5CYII="/>
 <image id="dxcc-135" width="24" height="18" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAwCAYAAAChS3wfAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAOxSURBVGhD7djhjRw3DIbhLSElpAR34HQQd2B3YHeQdJB0EHdgd+B04HTgdJB0MMED6AUEAQGMO83igNkfH6SjKI4+kqK4dztut+PKuK2Cq+HhgFVwNTwcsAquhocDVsHV8HDAKrga7uuAn6bxhzHO81nnTriPA2ZyP47xzeSA5q3Ne07GuQ5AzIjYhxHpj4Pc70P2bszJrNEht8c8GyfhHAc4fPNfx/h5yP++Hcer23F8HWtgTvbX0OGIee9qcyPOcQA4fBH8Y0T6yyBn7Zgc0NwaHbr22FtGrPY3Yb8DStnSXWT/HCT+Hen+bcE/Y6RPh6499socttg8oS7sdwCIJkcgIOURMn4aBBG1LtJgHnk68x42rM/XYSP2OqBKbl46O7i7LcoVudJ+RleGjmyQAWRdGzbnV2IT9joARM6B305RRF6kRdMavB/XAclfJjmCdDnBXnO2XIUTasE+Bzj46xFFkRJBxB28lEfW38jP6Y8YWSR7Ev3NBls9i76xMQv2OQB6wkRPFe9ei3yZIer1BeStkVmj01pFk62K5ObncJ8DRCY4vGhL4VLbPRdRuhGuE8wh1ujQbR8bbJVhYf3+E7HPAb35IqboIeHwZKInmkiUzuTGeW6NDl17yNlgi022N3eG+xxQZNxlRQ2QQAgBoyfOWOeHTM8l8ubptIeN7LHdd+oNnol9DiidFbY6PNGroPlbmtcVRhSSGemAq2CtKwB02rN+/4nY5wAR+fl2HL+NCM9XoI4OgZzRE4hsP4xK8X43zFeATbZ9Y1P0YZ8DigwgLGUrgj1t7nE/ekpzSFbn2NNYEWRrLpqwyQn7HAAOKY2RcXhz77jDdjV0dgi42znAfM4Oc7bs7Tll0/zFPoNzZBwSUdVcOjt4mYEIgmsrXLrXG9hjLxtsscn2i60BQaUWMSTNkUKiVhhRhFYHkFUv6NoHdY1smq/feyb2OkBkSlER7AeNqCND1nUQXetQgbRGh6496oB1MjarA+t3n4G9DghIF82esX4Ndq9V89508+oFZ6gJyHcl2GJj/c4G7HdAndr8DxHpjRCCdYql+IwcRNeens8q/uYuEPY7ICBRe1xNkM5Veve+Bqe5NTrdeXvZOCn6cI4D5qeqw9fc1B7LghxQD6DZoYP8vHe1uRHnOCCUsg5fRiDHAd/zb/HZxkk41wGhyt0rYUSsN735XOU3V/v/w30cEGZyc1PTfNa5E+7rgBeIhwNWwdXwcMAquBoeDlgFV8PDAavgari8A/4D/VQSALFusi4AAAAASUVORK5CYII="/>
 <image id="dxcc-137" width="24" height="18" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAwCAYAAAChS3wfAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAThSURBVGhD7VrfS2xVFJ7+gIv2el/0vvSYGrcolVQK7eGamvclDZSCikpUMrIgnAuXLEgcCJzrS13CghCyTAkCseipQMYIEVEYyWEqU8ZRkHu5Dzu+DetwZu05+8eZM4qNHyw8Zzhnr299Z621z97HmKhwxPgPlYZLAfgPlYZQAqTTaf7TuSMsJ2cBcrmcqK29JurrG0I7jRLgAC7gBG6ucBZgeHhExGIPibq6eukwHo/zS84M8A0O4AJO4OYKJwFWV1elI1gqlRLd3T3yeGBgkF9adsAnfIMDuBAvcHSBtQCU+nAyMREXCwsL8riqqlqmYWtr25lkA3wgaPiEb3AAF3DCsWspWAvAU7+6+mF5Pj09LY3EcHHuCh40+QUXKgU8iMPDQ35rIKwECEr9lpZWSYrEAKlygwcNDjgHp0wmI3Z3d6UItqVgFMAm9XHe1dXNby0b/EH7s2JpaUlMTn4kj21LwShAlKn/IH8sDr5bFluvvCVt7dFGaX881yt2RsbFP3Nfy2tMoKDBZXNzU8zMzCilgHObWUErQFSpj6DSH9z2AjYZrjUJMT8/Lzkkk0lxdHRUkBUus4JWABq0lNTPrfwsUo3tSpAmW2/qEMe/rfHhCkDZyUvBPysgBh20AiCdMFDY1M8mP1MCc7WDb5f5sB540LxBEncdtAIQkFI1NbVOqZ9JJJVgwpouE3jQ4Aiu4GwDKwEADA6zSf2d9W3x62MtSiBhDeWg6wn++ieetrAWgICmQjNCEOZ6hpQgSrU/P05wNx6QleBkanjF4CyACem/T8T3DR1KAFGYLgvCInIBpr/ZUIhHZbqGGBaRC9Dyzg8KcRtD1ow99aroa35bGo5/qm8ruGZn+F3urmRELkB171di6ok+JUCdvdY0JGIddxW70j4rhaDrtl5+k7srGZELAOLX2z5UggyyocY3lMC5vdg85l0fNcoiAOzWk4NKsNzwdHmwQTb7+M2LIUDVC196pP3pyy0o7YOs8+n3L0YJoAn6iV999lPZ1JARMBzjNx6gyXDPhWiCmAY5+ajsQkyDeBHixKOwR56ZEvcyWe6uZDgLgEUG1gO6V+GBT35RAijVRl+/w914oOW57QLIDycBaLVFC48gIAv8zbBUq3r+C/Fv9oC78eBfoOkeTDFYCQBl8fUFjvgaPAif/7itBBLWUjvBu7x8bwIcXb5aGQVIJBJyYAravyFCa/AgRNEQIWQQ+N4E8cJ+AHiBuwlaAZBSGNC/JQaHcGxTCgACCFMOuGf197/4cAUYGRn1Ut8vBpbFtCWm27cAtALwTVESxKUUAPSErviKEmSQoYnmTu7zYQqwuLgoN0OxI4y/1AewTxjZpihAG4+oKyoFONvf37cuBQKEQFngZcmfFTiHIVtMgQP0tGHZbFbk83nJiVIfXEkME4wCYEAMTKWAfXh8fblxo9OpFKKEv+uDQ3//SzIL9vb2vA8jJIYJRgEAfylsbGyIvr7+UKUQBYp1fZyPj78nRaB3AlPqE6wEAIqVAs5dZoVSYer64IZMPD095bcGwloAXgrFZgWIVE4BMDZ86Lo+OCITbGEtABA0K5znP0i4dn0OJwEAXgrlfupBgE/68uPS9TmcBaBSgNm+bpYT4EB8wjwIZwEAOA3jrFwAl7API5QA/ydcCsB/qDRUvAD/AcV8MWKUVFbLAAAAAElFTkSuQmCC"/>
 <image id="dxcc-141" width="24" height="18" href="data:image/png;base64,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"/>
@@ -45,6 +44,7 @@ SOFTWARE.
 <image id="dxcc-29" width="24" height="18" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAwCAYAAAChS3wfAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAUBSURBVGhD7Zn7T1NnGMdPGFsdWjgWqwIZdYvbwqIxOGd0SLxMk2VsYV7YWBSnbLgxZMoGcqs9DEW5DJCbCNYgF4UWoVzacr8ocZE4E80kzpBMnXNmm7v9BZ/llOyX01+sLmld+8MnTb9pn5x83vd5e55TwawNw5sRlIG34ROgDLwNnwBl4G34BCgDb8MnQBl4Gz4BysDbEP4eE/BmfAKUwePya7/AX6POuafynwn4Y1jgvk2gtTqMe70CDwadP+OJPJaA34cEpk0Ckw06Jk4vxVKmQ5JW01OmY7ha5PJpHdPdOo+W8cgC5G1+uVHH6AmRtuJFWAr9GMsNoKliA4PZAYyU+HP6yCLGqgQuNCz1WAmPLEBefUuRSOM7cynRhnD0XZEybQhfp2qp1i2kJGYuhRELaFsbjFGax89W5xqewCMJuNUxswOmzCJVHwQivaqlKC6I4rhwjm4WKY8L59AWkfxNGirjgzhf6cefI4LjbPC0A9IlAfLF10n+SBmzMUv+jvc3TQK1Wc9SnRdKaW4AVXtnYTQ8xVd6DTW5Ki7V+jm+2yUJ6PUqpIP+3LE413YXLgmQT3pJFpAyy/F6r9OPqTIVfdkqyjbP4dg6kaqYEM7sfx2zYRUnpUim+yK5OxDKYckPKV2FJD3DjTPOtd2FSwLkbdx3XKC5UGCkXuBGmYqz2hBKI+ZTsE2NUbeQc1HhNFZUc1iSkKQMJEniii2R784INBUKnCsV+G3Auba7cEmAzLR9OYODg0z1RHKzXEWTNgQpWYU+3Y+SdRq614RTJ+VRm63nuF6iuaKe68OJ3LcLjI+Pc7EzwaPOAZcEyBd+tXEZ1mNHOH/wBS5lBNCsDeFA6nISk2OojArGtCacGqmAk1I+l/T1DDd28m3Xx1wvV2EvyWOkItbRSsra7sIlAVOlKtqiQrB8FsPA3kX0xYoYI+ZzJMufzPRwjkZrOLBkPca0HI5lSZRlG+htt3DBuIcLmQF0799B+1s6zn8529FOyvruwCUBd8/5Ydv9IlarlY7dLzF5SEW9biE16zRIMUtIWhXLmwfS+WjnVkzHa6grKsFkMnHZtgv73tkMDQ3RuW8916ufdqrtLlwSIK/aN3mv0Ba9Fmv8YgaLdRhjg2h4X43xPTW7VmxhW3Y8Gzel0ZGowZomYvlEQ29yFJPZAZxdsQpr+hvct8z8NHoCDy1A7v9rRSp64hZjb2nhe1sk4+U6WrcGYd6hxpygpultEf3KlbRuCaY7TYMtR6QvU6QvZQ0PhgSGrVZ6vtjAWJLaYw7ChxYgI4+6186+xsjICDftzgLM29W0pATTlTSP5vwwGvPDsOzQ0pc6I2BiYoKL7R9y2/QE7gAZedWutIcy0LaLq6ZQJusW0KIQ0JzyPL0GEVumiD1DxGYQGZWiudMlMGzazWhLpGOOUNZ2Fy4JkOf95qrn6Do1h/qvI/ipR6AxIYLW7WraEtQYd2poP7yf5vgobNmB9BsCMW/U8UN7IA3lL9NZH4j5xFyumeY41XYXLgm43SmQkpNMas4+9un3OEZcuS36Dctpz4qm7mQBhmI9lfW12PM+ZTB3Nbc7Ah0rLhVsJykzlc+zk+g9tcyptrtwSYB8AyPfxt7tntkN/+Zya8g9LnPLIvBLv/MTIXkc/rFrJn9iW+D/iE+A8o8Cb8MnQBl4Gz4BysDb8AlQBt6GT4Ay8DZ8ApSBt+H1Av4BsSbJWjZSLfkAAAAASUVORK5CYII="/>
 <image id="dxcc-291" width="24" height="18" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAwCAYAAAChS3wfAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAANdSURBVGhD7Zi/axRBFMf337AQLATLgMVBQLEwCIIoKqQT4oka/JXo2cWYQhQMglaKEYTIFaYJaOM1KijamNM0KjaCijaBQJTUT74n73j3nbd3F9Gdg9mBL3f53GZ35r0339mZbNPQERkkna4clKc7RwpTpg+u7D3fEndo246TMjI6FXDo8LFrAYOOTt4KWLfrLY8SgC2Vqrz/9KUlfNfObN4+Jq+XPsq3HysytPtMB288b8rar3UZ3nexYzALj18KGg/2Xr3R4hwc5lECAKEDtnMYpMdVGODk9FzA9XpUjuWoInCtMr0/89r+cWmevVCY2gGwmrh0V27cWZStw8c7+KHqVZmrNwKOQYDzFNooh/DcIpsbAJQxSp85OudxVAKmT78cGcf04SrRZxTZ2gFAVjWz9juk85+5zv+/4fbT+kiUAMD4YGoQm6BWgzVBCOaF7LIJYgBfv68EK8fl2bqs/VwPzJH51IkZ+Xz/QWFqVwDK1TM1MHTS4wgCc5Q3OJc3OILTi0dbBaxgTp7zo5NekHQgzLpxL6jQQAQAUwHlzW6P6YB3AuZaxuzqeRxBRONpAkULgJ376JjtnJYnc/0fMDvIPK730bdO/c1Oi2gm+PDRi5bYBNGhJ8+W3Ky/evMhMEdkF5yzi6kAzibIPEoA9MGQ7ZxylD5zDNTjGBCmkMexmngmaHm0ANjM97MBstfrQOzf+jtzvg/rysxtWX23XJgCE/yXG6A8zhsgq2gmaIWO2c5pNnkDZLMMaRn34rwBstUUJQDdTBCbFnCuBpggzJGrQc2Rs67Xc9aZRwkAhHL1TC3PBNFxb2ME7m2AEBBwNkHmf16F5wuTOwWw5GlmURG2Kvrh9nOjPNoqYIWMe2+C6JzHddvrvfHlcbwheivNQAQgb2OEeepxlLH3bs/cngKBa9krh6IEAOWHUyCITXBs4qZMz9aDNz49HcrjnHXlnHXmtQPj0jxXK0ztCtDzANs5CGu2Z3bgeRsjNDY7VI93CsQ82irApzcqZJiz3It794Lp9cMLD8CeXVUZJF0fPRWc3P5PZWwKqbUyAAxSaxmfkqamjF0xNZUBYJCastW3y5KyylWAQWqtDACbQmoqA8AgNWW8PUxNpQkySK2VAeBT0tRUrgIMUlPyAfgNa8CsZM98KoAAAAAASUVORK5CYII="/>
 <image id="dxcc-318" width="24" height="18" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAwCAYAAAChS3wfAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHiSURBVGhD7ZhdSgMxFIULpfRFCiJFKYMg4pMrcAVuQDegK9AN6ApcgRvQFbgQ3YC+a3+10mrkDETKyUxmUkx75ebhg3KSDpMvyU3axmt2YDTT4EAb0QW8He47mSSiCRid98zorGc+HzacNklEE4CZN6ZhvvpNM77YcdqlECRgcLybw3kRH7ebZvbUNvOXlhmeZk67FIIEYFCAcx/vN1tOJokgAfPnVg7nPhaLYP9oT1xRrC0ASx97GtTdBgwGP3tsm+ldR8y2cATgJYcnmQNe2grIB1DQxze7mH37DBRGbl8XjgCAI+x70PwdcBXoi+/wcxhIQGFEHanTfxUUCgCYTZzhPFgGfXwzz0yuu062TkoFWPDCRasB2fhy2+n/36gUAFD5WUDoaSCVSgGL1Z9XwjKnwTLfiUmlABQsDBbFy94E8RlZ6KXIPk+ShEoBWOpFtzlkIdvAngB29UipH14BqO6+2UIbBsZ5GeiLbRQiLjZeAX8Nbn+QECouJtEFSLnylhFNAG56k6uu3j9EsMRtwUPlD7ktrpJoAnBKTO87eeXnNklEE2CR8qOnjOgCpJMEcKCNJIADbSQBHGgjCeBAG0kAB9pIAjjQRhLAgTaSAA60kQRwoI0kgANtJAEcaEO9gB+THXCvGyjDlwAAAABJRU5ErkJggg=="/>
+<image id="dxcc-330" width="24" height="18" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAwCAYAAAChS3wfAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAARsSURBVGhD7VfPa1NZFH74D+gfICjMxqULt9Isa3VQlJIwLqpJcUTaRtCSaNUmumi0YFtn0ChM42IIQso4tmjRiAlYioqaYRiZoeO02No0TWM7bRlGRDjDd+q5XC5ppIteYd47cPLuOd/9zrvnu+9XnK9SPnKzO2bCbe4JYCbc5p4AZsJt7glgJtzmngBmwm3uCWAm3OaeAN8MHyfxukyAXc/pWDh/Xo1NXJ9XK1cN//pOszo3xtUwjHf/HKrK9d9trcqV863WF3IOfkLZCBWXZ+nUSDcDfYWbPO592U+nR7op/fsdzg+NP2IM84G35mI8HnydpfQfg4xhHrBwLs4u3NSrAca7nl3jOPQgorgXnn6vFgVO8tc0NxO410bDE3kWHtz4kysr3GyE52XGhpl7+cUPnMd6cW70JFzpSdZl9uRcePod7R88SvfGcxR5fJG6n9+gwN1WasvFKP6kj+Pg/XYK5+PUV0jR2dHLCpe58dE+io5cpCuFm1T/UxNjUku4l55fZ/zA0FFqzkYZ+/Zhh+JKLWCx0V7CuhBf++VHriW1gWNd8CPZ03Rq5BJj4dx5Ony/nSKPE8xFT6nfMmodiKUnuKzLISKaWprBQVmtePH9MruO6fGryp9qLPhqcbVauplxrdprrSUxC/AlbL6nhyqxGDvGX8qsC/C+UKCPCwv0YWKCKvE4O2I4MNtmTQA0N713Ly0PDdE/uRznpurq2GHIAcMcm0JYEQC7Pb5lC+8yGhTTBYABwxzMBceGWREAjZXDYVq+fZuPYqYAwHAl4KgLtZ5mRYAxx+HGKp2d7GKmAIJjLjg2bN3PgvtZmsGufk4A2XlwbDwL1l0A3NMiABqcaWpSmCkAMBHof3MFwPBQw24uplL0etMmFgWmC4AcMMzBXHBsmBUBsKv42OEmN25Uu6wLgBwwzMFcWx9HVgSAySsOO4zLG0cRQM+Zr8r1NmsCoDH5AMJrDg1PbNvGjrG8HjFHbhEbZk0AMRYin6dSKERjGzawY4ycrY8f3awLgAccdhlePHiQio2NKrbx2jONBTCVrxXLHxcd0+N/jSbWWks3M65Ve621JHamfD6+D3EUrxW/2bGDXcf0+K/Nm1flmnG1WqvN/VzttdaS2CkGAjQTCtFiJkOl5mZO4j/6XDRK5UiEytEoldrbqej309KtW4xN1dczXmppYW4lkaCFZHIF8/kYm21rYxfufG8v49ONjfzAKwaDijvX0aEWNhMM8l9krGXa76dKVxdhjeCCAy54qF3u7GTu3JkzzJ1taeFzYz6473p6VE+yLrMnvgImd+6kD5OT9LahgQmzx45xrnzyJMfzySSNb91KC1ev0rtEgt5s3844MHAW02nmAEMMTGoJt3LuHOOlQ4f4g0fnvt2zR8WoXT5xYmXRu3at4A0NzIU44GLh8L/7+2l63z4WDDFqgyM9LQ0MqHUglp54Qz6ty8EryM3uCWAm3OaeAGbCbe4JYCbc5p4AZsJt7glgJtzmngBmwm3+H7vWx4Wx8i2PAAAAAElFTkSuQmCC"/>
 <image id="dxcc-336" width="24" height="18" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAwCAYAAAChS3wfAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAJkSURBVGhD7Zq9alRBFMfvG+gbxDdQ0EKwMIXWRqwT10YwjVYLVop5gLU3YLqk08KAxYK7RUQFd2WbELfYFEFiEfyCFGlGfrMZuTmzuYm4Z0Y49weHyz0z+3H+M2fOucsWzjiFdFijFkA6rFE8Xh46y1YUl1870xY5rFnksGaRw5pFDmt29d57Z9nqPkA6UtJaHUlXcrIJQPDkYH/rhxxKShYBvv08cGevt73NLn6Qw0nJIsD91qY7d7PrV59d8KKzK6ckI7kAMmj6ccRgV+QguQBsebntEeDRs+ERXypUBLj9ZBA3HP9gN5o9+RFTQ0WA0Zd9d+Za2801e+7Nxz1vL7tffTCNpcEfX9nYBZj08T68nxYqAgBbmlN++/DLk+vcH5frnAkI1Ont+Xuu3GunhpoABDoz1/Er/v3XuOwhQhXl84HV5/XaqAkAz1/t+FW8sLDhAzqJUCGYzzVFeVQVAC423vpgVtZ35NBE2DHMv3L3nRxSQV2AS3fGAoTcPokHrU0//9bDvhxSQVWAv02BT5/HKcBcrlQCbdQE4BAkEEohZYyAnq5ty2lH4AAMXSFXhNNGTYBQBkMNJ7e5pyJMAnHKZ0Uoi9qPzCoCEDTBsvrkPkZgoREKPow+IZRJVr08xn1V7zANVASYdivM06MWKgKEVnbSyvE7XDm3w+prBlmFigBVhGYn5Dplj35/klgpSC4AkCKseuj3KZe5yCIAq82qI8L5ef1SV0UWASD8KJqi2akimwCg/ah7GrIK8D9Q/0FCNh3mLHJYs8hhzSKHNYsc1kz+YcCa1X2AdFijFkA6rPEb7K9RsSrBtSkAAAAASUVORK5CYII="/>
 <image id="dxcc-379" width="24" height="18" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAwCAYAAAChS3wfAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAJ7SURBVGhD5ZYxK8ZRFIffb+AjEGVjVAYZxGSQUkhIilIGJcVElJIJiyKzTEomo1gwi1IGk5gMSl2d4dTr3Pf/v/eec+69L049+31+y30qla5No83j5Zj5uh9S5am3zdw3t6hToY+XMr60aD1eystMh/VwLdQHuDidsgQkxJQHVAfonl6xBCS87/VYD9ZGdYCDw1lLgksKeUBtgMaBNUuCy8d5v/XQWKgNsL07Z4lwAPmH9lbrobFQGaChb8O83g1bMqF83g4mlQdUBphfXbBkQgH5WH99GSoDaIRPDnlAPIBG+MT+68sQDyANn5zygGgAafik+uvLEA0gCZ96kAfYA0jCJ2XouGAPwA2f1KHjgjUAN3xyhE4RzyOj5uPqmjcAJ3xyhQ4FxfFYA3DCJ7c8FWcPwAmfnH99kThe8ACh4ZNL3iWOFzRAaPjk+Ot9xfGCBggJn9TyoeJ43gOEhE/K0OGK43kP4Bs+qUJHKo7nNYBv+KQIHS1xPK8BfMInduhoi+N5DeATPrHkY4njOQfwCZ8Yf31scTznAK7w0ZZPJY5XOoArfDT/+tTieKUDlIWPlnwucbzCAcrCRyN0cok/vb2Yo5szM3mybpq2BosHKAofaeikFreElzt/QsWBovCRhE4qcacwhcoDtcKHGzqxxYOFKVQeqBU+ofKxxMXCFCpfK3xC/nptcXVhCh2Aho+vvJZ4dGFKtTwNH5+/XiqeXJhSPUB1+LjkueLZhSkoXx0+ZaETKl53whQcAMOnKHR8xetemALyGD61Qscl/uuEKTAAhA8NnSLxXy9MgQEgfFCeiv85YQqED/z1KP7nhSn7SxNm/3jn/wgTvgH7uqvGWRaECwAAAABJRU5ErkJggg=="/>
 <image id="dxcc-390" width="24" height="18" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAwCAYAAAChS3wfAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKgSURBVGhD7Zi/SxxBFMetUxpIME1UiCjBygRtBDFFbG209JoEbOy0Ml0CgpAmNtpqYZ2AgXQK/gGSfyDo+QN/cJ4cx4UgE76jcyTfmTXZfTN3wsyDD7v79u3uzXfezLy5joMHj1XMdLAjNpIA7IiNJAA7YiMJwI7YSAKwIzaSAOyIjZYKcDLySp2+ntRHvtcuggpwNPBCXX1aVT/3viuXwY/7iONnW0UQAdCg2vomt/dOQ3w7hPAuwOnEpLquXHL7tMFf//JVXbyd03EGXNc2NtWvH/v6mt8ZEq8CoCFZdrWypspP+qxn/gT3qx+W9Xv4Xii8CYCJzdXz8OXt1eOXYxr2h8CbAEhfNjS+6Ix/PDRq+ULgRYDKwjtuu7bK/KIVm4fDnsG/rs+mS1aMFC8CuHofSxzHSUFG/WseyYtYAKS4yy7e+JnIyl3Pmuew+uctK0ayfIoFwKztMt89BYxV3y9rgSEGskIyNIIJwHESIObZ1Ax/QhvmH47Pg1iAxs4u/ybV2N614oqAxuFdWYbiiZ/Ji1gA/Ag2TIocVxSkN75xfVnlz+js4/i8iAVoxRAAGAYuK1pnGMQCZJW/2PZybBHKj3pvjrcCIBPM/gHDT7rcigXI6hns7ji2EJ1P9RGNhnFZjSWwrcsgwA7PZUf9xX8YKD/sbp6bXucYKV4EQA+4TJqeh93Pm+ch6grgRQCA7a7Lig6F89Ks5QuBNwGAqyaAIRP+dzig9K0ufbT8ofAqANI0SwQY/v87GR63ngMQCCVufetbsHR34VUAQ9ZwMIZCCRWewewm8Ry/KzRBBAD6j1FHlegyxEmWMgnBBDDojcx0SVeMWC4xRHDENfytTHcXwQW47yQB2BEbSQB2xEYSgB2xkQRgR2wkAdgRG78BCDnF1zGoSs4AAAAASUVORK5CYII="/>
@@ -338,277 +338,277 @@ SOFTWARE.
 <text x="738" y="927" class="report tx">-09</text>
 <rect y="940" width="850" height="36" fill="#f4f8f8"/>
 <path d="M0 975h850" stroke="#e1e9ea"/>
-<use href="#dxcc-503" x="8" y="947"><title>Tchéquie</title></use>
-<text x="39" y="963" class="call">OK1IF</text>
+<use href="#dxcc-330" x="8" y="947"><title>Iran</title></use>
+<text x="39" y="963" class="call">EP2AES</text>
 <rect x="544" y="946" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="204" y="963" class="">30/12/2026</text>
-<text x="344" y="963" class="">23:26</text>
+<text x="344" y="963" class="">23:35</text>
 <text x="468" y="963" class="">60m</text>
 <text x="548" y="963" class="mode">FT8</text>
-<text x="630" y="963" class="report rx">+00</text>
-<text x="738" y="963" class="report tx">-13</text>
+<text x="630" y="963" class="report rx">—</text>
+<text x="738" y="963" class="report tx">—</text>
 <rect y="976" width="850" height="36" fill="#fff"/>
 <path d="M0 1011h850" stroke="#e1e9ea"/>
-<use href="#dxcc-284" x="8" y="983"><title>Suède</title></use>
-<text x="39" y="999" class="call">SM2LIY</text>
+<use href="#dxcc-503" x="8" y="983"><title>Tchéquie</title></use>
+<text x="39" y="999" class="call">OK1IF</text>
 <rect x="544" y="982" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="204" y="999" class="">30/12/2026</text>
-<text x="344" y="999" class="">23:17</text>
+<text x="344" y="999" class="">23:26</text>
 <text x="468" y="999" class="">60m</text>
 <text x="548" y="999" class="mode">FT8</text>
-<text x="630" y="999" class="report rx">+02</text>
-<text x="738" y="999" class="report tx">-05</text>
+<text x="630" y="999" class="report rx">+00</text>
+<text x="738" y="999" class="report tx">-13</text>
 <rect y="1012" width="850" height="36" fill="#f4f8f8"/>
 <path d="M0 1047h850" stroke="#e1e9ea"/>
-<use href="#dxcc-269" x="8" y="1019"><title>Pologne</title></use>
-<text x="39" y="1035" class="call">SP1IWC</text>
+<use href="#dxcc-284" x="8" y="1019"><title>Suède</title></use>
+<text x="39" y="1035" class="call">SM2LIY</text>
 <rect x="544" y="1018" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="204" y="1035" class="">30/12/2026</text>
-<text x="344" y="1035" class="">23:12</text>
+<text x="344" y="1035" class="">23:17</text>
 <text x="468" y="1035" class="">60m</text>
 <text x="548" y="1035" class="mode">FT8</text>
-<text x="630" y="1035" class="report rx">-07</text>
-<text x="738" y="1035" class="report tx">+03</text>
+<text x="630" y="1035" class="report rx">+02</text>
+<text x="738" y="1035" class="report tx">-05</text>
 <rect y="1048" width="850" height="36" fill="#fff"/>
 <path d="M0 1083h850" stroke="#e1e9ea"/>
-<use href="#dxcc-281" x="8" y="1055"><title>Espagne</title></use>
-<text x="39" y="1071" class="call">EA4AA</text>
+<use href="#dxcc-269" x="8" y="1055"><title>Pologne</title></use>
+<text x="39" y="1071" class="call">SP1IWC</text>
 <rect x="544" y="1054" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="204" y="1071" class="">30/12/2026</text>
-<text x="344" y="1071" class="">23:09</text>
+<text x="344" y="1071" class="">23:12</text>
 <text x="468" y="1071" class="">60m</text>
 <text x="548" y="1071" class="mode">FT8</text>
-<text x="630" y="1071" class="report rx">-06</text>
-<text x="738" y="1071" class="report tx">-09</text>
+<text x="630" y="1071" class="report rx">-07</text>
+<text x="738" y="1071" class="report tx">+03</text>
 <rect y="1084" width="850" height="36" fill="#f4f8f8"/>
 <path d="M0 1119h850" stroke="#e1e9ea"/>
-<use href="#dxcc-269" x="8" y="1091"><title>Pologne</title></use>
-<text x="39" y="1107" class="call">SP9RKM</text>
+<use href="#dxcc-281" x="8" y="1091"><title>Espagne</title></use>
+<text x="39" y="1107" class="call">EA4AA</text>
 <rect x="544" y="1090" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="204" y="1107" class="">30/12/2026</text>
-<text x="344" y="1107" class="">23:03</text>
+<text x="344" y="1107" class="">23:09</text>
 <text x="468" y="1107" class="">60m</text>
 <text x="548" y="1107" class="mode">FT8</text>
-<text x="630" y="1107" class="report rx">-01</text>
-<text x="738" y="1107" class="report tx">-04</text>
+<text x="630" y="1107" class="report rx">-06</text>
+<text x="738" y="1107" class="report tx">-09</text>
 <rect y="1120" width="850" height="36" fill="#fff"/>
 <path d="M0 1155h850" stroke="#e1e9ea"/>
-<use href="#dxcc-266" x="8" y="1127"><title>Norvège</title></use>
-<text x="39" y="1143" class="call">LA6PTA</text>
+<use href="#dxcc-269" x="8" y="1127"><title>Pologne</title></use>
+<text x="39" y="1143" class="call">SP9RKM</text>
 <rect x="544" y="1126" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="204" y="1143" class="">30/12/2026</text>
-<text x="344" y="1143" class="">23:01</text>
+<text x="344" y="1143" class="">23:03</text>
 <text x="468" y="1143" class="">60m</text>
 <text x="548" y="1143" class="mode">FT8</text>
-<text x="630" y="1143" class="report rx">-07</text>
-<text x="738" y="1143" class="report tx">-11</text>
+<text x="630" y="1143" class="report rx">-01</text>
+<text x="738" y="1143" class="report tx">-04</text>
 <rect y="1156" width="850" height="36" fill="#f4f8f8"/>
 <path d="M0 1191h850" stroke="#e1e9ea"/>
-<use href="#dxcc-269" x="8" y="1163"><title>Pologne</title></use>
-<text x="39" y="1179" class="call">3Z0YL</text>
+<use href="#dxcc-266" x="8" y="1163"><title>Norvège</title></use>
+<text x="39" y="1179" class="call">LA6PTA</text>
 <rect x="544" y="1162" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="204" y="1179" class="">30/12/2026</text>
-<text x="344" y="1179" class="">22:58</text>
+<text x="344" y="1179" class="">23:01</text>
 <text x="468" y="1179" class="">60m</text>
 <text x="548" y="1179" class="mode">FT8</text>
-<text x="630" y="1179" class="report rx">+00</text>
-<text x="738" y="1179" class="report tx">+04</text>
+<text x="630" y="1179" class="report rx">-07</text>
+<text x="738" y="1179" class="report tx">-11</text>
 <rect y="1192" width="850" height="36" fill="#fff"/>
 <path d="M0 1227h850" stroke="#e1e9ea"/>
-<use href="#dxcc-265" x="8" y="1199"><title>Irlande du Nord</title></use>
-<text x="39" y="1215" class="call">GI8RPM</text>
+<use href="#dxcc-269" x="8" y="1199"><title>Pologne</title></use>
+<text x="39" y="1215" class="call">3Z0YL</text>
 <rect x="544" y="1198" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="204" y="1215" class="">30/12/2026</text>
-<text x="344" y="1215" class="">22:53</text>
+<text x="344" y="1215" class="">22:58</text>
 <text x="468" y="1215" class="">60m</text>
 <text x="548" y="1215" class="mode">FT8</text>
-<text x="630" y="1215" class="report rx">-16</text>
-<text x="738" y="1215" class="report tx">-01</text>
+<text x="630" y="1215" class="report rx">+00</text>
+<text x="738" y="1215" class="report tx">+04</text>
 <rect y="1228" width="850" height="36" fill="#f4f8f8"/>
 <path d="M0 1263h850" stroke="#e1e9ea"/>
-<use href="#dxcc-266" x="8" y="1235"><title>Norvège</title></use>
-<text x="39" y="1251" class="call">LB9ZG</text>
+<use href="#dxcc-265" x="8" y="1235"><title>Irlande du Nord</title></use>
+<text x="39" y="1251" class="call">GI8RPM</text>
 <rect x="544" y="1234" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="204" y="1251" class="">30/12/2026</text>
-<text x="344" y="1251" class="">22:51</text>
+<text x="344" y="1251" class="">22:53</text>
 <text x="468" y="1251" class="">60m</text>
 <text x="548" y="1251" class="mode">FT8</text>
-<text x="630" y="1251" class="report rx">+22</text>
-<text x="738" y="1251" class="report tx">-09</text>
+<text x="630" y="1251" class="report rx">-16</text>
+<text x="738" y="1251" class="report tx">-01</text>
 <rect y="1264" width="850" height="36" fill="#fff"/>
 <path d="M0 1299h850" stroke="#e1e9ea"/>
-<use href="#dxcc-224" x="8" y="1271"><title>Finlande</title></use>
-<text x="39" y="1287" class="call">OH3JA</text>
+<use href="#dxcc-266" x="8" y="1271"><title>Norvège</title></use>
+<text x="39" y="1287" class="call">LB9ZG</text>
 <rect x="544" y="1270" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="204" y="1287" class="">30/12/2026</text>
-<text x="344" y="1287" class="">22:49</text>
+<text x="344" y="1287" class="">22:51</text>
 <text x="468" y="1287" class="">60m</text>
 <text x="548" y="1287" class="mode">FT8</text>
-<text x="630" y="1287" class="report rx">-11</text>
-<text x="738" y="1287" class="report tx">-07</text>
+<text x="630" y="1287" class="report rx">+22</text>
+<text x="738" y="1287" class="report tx">-09</text>
 <rect y="1300" width="850" height="36" fill="#f4f8f8"/>
 <path d="M0 1335h850" stroke="#e1e9ea"/>
-<use href="#dxcc-336" x="8" y="1307"><title>Israël</title></use>
-<text x="39" y="1323" class="call">4X1VL</text>
+<use href="#dxcc-224" x="8" y="1307"><title>Finlande</title></use>
+<text x="39" y="1323" class="call">OH3JA</text>
 <rect x="544" y="1306" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="204" y="1323" class="">30/12/2026</text>
-<text x="344" y="1323" class="">22:43</text>
+<text x="344" y="1323" class="">22:49</text>
 <text x="468" y="1323" class="">60m</text>
 <text x="548" y="1323" class="mode">FT8</text>
-<text x="630" y="1323" class="report rx">-18</text>
-<text x="738" y="1323" class="report tx">-03</text>
+<text x="630" y="1323" class="report rx">-11</text>
+<text x="738" y="1323" class="report tx">-07</text>
 <rect y="1336" width="850" height="36" fill="#fff"/>
 <path d="M0 1371h850" stroke="#e1e9ea"/>
-<use href="#dxcc-236" x="8" y="1343"><title>Grèce</title></use>
-<text x="39" y="1359" class="call">SV3AUW</text>
+<use href="#dxcc-336" x="8" y="1343"><title>Israël</title></use>
+<text x="39" y="1359" class="call">4X1VL</text>
 <rect x="544" y="1342" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="204" y="1359" class="">30/12/2026</text>
-<text x="344" y="1359" class="">22:41</text>
+<text x="344" y="1359" class="">22:43</text>
 <text x="468" y="1359" class="">60m</text>
 <text x="548" y="1359" class="mode">FT8</text>
-<text x="630" y="1359" class="report rx">-06</text>
+<text x="630" y="1359" class="report rx">-18</text>
 <text x="738" y="1359" class="report tx">-03</text>
 <rect y="1372" width="850" height="36" fill="#f4f8f8"/>
 <path d="M0 1407h850" stroke="#e1e9ea"/>
-<use href="#dxcc-223" x="8" y="1379"><title>Angleterre</title></use>
-<text x="39" y="1395" class="call">M0EBM</text>
+<use href="#dxcc-236" x="8" y="1379"><title>Grèce</title></use>
+<text x="39" y="1395" class="call">SV3AUW</text>
 <rect x="544" y="1378" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="204" y="1395" class="">30/12/2026</text>
-<text x="344" y="1395" class="">22:30</text>
+<text x="344" y="1395" class="">22:41</text>
 <text x="468" y="1395" class="">60m</text>
 <text x="548" y="1395" class="mode">FT8</text>
-<text x="630" y="1395" class="report rx">-11</text>
+<text x="630" y="1395" class="report rx">-06</text>
 <text x="738" y="1395" class="report tx">-03</text>
 <rect y="1408" width="850" height="36" fill="#fff"/>
 <path d="M0 1443h850" stroke="#e1e9ea"/>
-<use href="#dxcc-266" x="8" y="1415"><title>Norvège</title></use>
-<text x="39" y="1431" class="call">LB5WB</text>
+<use href="#dxcc-223" x="8" y="1415"><title>Angleterre</title></use>
+<text x="39" y="1431" class="call">M0EBM</text>
 <rect x="544" y="1414" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="204" y="1431" class="">30/12/2026</text>
-<text x="344" y="1431" class="">22:22</text>
+<text x="344" y="1431" class="">22:30</text>
 <text x="468" y="1431" class="">60m</text>
 <text x="548" y="1431" class="mode">FT8</text>
-<text x="630" y="1431" class="report rx">-02</text>
-<text x="738" y="1431" class="report tx">+01</text>
+<text x="630" y="1431" class="report rx">-11</text>
+<text x="738" y="1431" class="report tx">-03</text>
 <rect y="1444" width="850" height="36" fill="#f4f8f8"/>
 <path d="M0 1479h850" stroke="#e1e9ea"/>
-<use href="#dxcc-248" x="8" y="1451"><title>Italie</title></use>
-<text x="39" y="1467" class="call">IT9JOB</text>
+<use href="#dxcc-266" x="8" y="1451"><title>Norvège</title></use>
+<text x="39" y="1467" class="call">LB5WB</text>
 <rect x="544" y="1450" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="204" y="1467" class="">30/12/2026</text>
-<text x="344" y="1467" class="">22:20</text>
+<text x="344" y="1467" class="">22:22</text>
 <text x="468" y="1467" class="">60m</text>
 <text x="548" y="1467" class="mode">FT8</text>
-<text x="630" y="1467" class="report rx">-08</text>
-<text x="738" y="1467" class="report tx">-09</text>
+<text x="630" y="1467" class="report rx">-02</text>
+<text x="738" y="1467" class="report tx">+01</text>
 <rect y="1480" width="850" height="36" fill="#fff"/>
 <path d="M0 1515h850" stroke="#e1e9ea"/>
-<use href="#dxcc-281" x="8" y="1487"><title>Espagne</title></use>
-<text x="39" y="1503" class="call">EB5AFK</text>
+<use href="#dxcc-248" x="8" y="1487"><title>Italie</title></use>
+<text x="39" y="1503" class="call">IT9JOB</text>
 <rect x="544" y="1486" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="204" y="1503" class="">30/12/2026</text>
-<text x="344" y="1503" class="">22:18</text>
+<text x="344" y="1503" class="">22:20</text>
 <text x="468" y="1503" class="">60m</text>
 <text x="548" y="1503" class="mode">FT8</text>
-<text x="630" y="1503" class="report rx">+04</text>
-<text x="738" y="1503" class="report tx">+01</text>
+<text x="630" y="1503" class="report rx">-08</text>
+<text x="738" y="1503" class="report tx">-09</text>
 <rect y="1516" width="850" height="36" fill="#f4f8f8"/>
 <path d="M0 1551h850" stroke="#e1e9ea"/>
-<use href="#dxcc-223" x="8" y="1523"><title>Angleterre</title></use>
-<text x="39" y="1539" class="call">M1DBF</text>
+<use href="#dxcc-281" x="8" y="1523"><title>Espagne</title></use>
+<text x="39" y="1539" class="call">EB5AFK</text>
 <rect x="544" y="1522" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="204" y="1539" class="">30/12/2026</text>
-<text x="344" y="1539" class="">22:16</text>
+<text x="344" y="1539" class="">22:18</text>
 <text x="468" y="1539" class="">60m</text>
 <text x="548" y="1539" class="mode">FT8</text>
-<text x="630" y="1539" class="report rx">-08</text>
-<text x="738" y="1539" class="report tx">-05</text>
+<text x="630" y="1539" class="report rx">+04</text>
+<text x="738" y="1539" class="report tx">+01</text>
 <rect y="1552" width="850" height="36" fill="#fff"/>
 <path d="M0 1587h850" stroke="#e1e9ea"/>
-<use href="#dxcc-269" x="8" y="1559"><title>Pologne</title></use>
-<text x="39" y="1575" class="call">SP9UH</text>
+<use href="#dxcc-223" x="8" y="1559"><title>Angleterre</title></use>
+<text x="39" y="1575" class="call">M1DBF</text>
 <rect x="544" y="1558" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="204" y="1575" class="">30/12/2026</text>
-<text x="344" y="1575" class="">22:13</text>
+<text x="344" y="1575" class="">22:16</text>
 <text x="468" y="1575" class="">60m</text>
 <text x="548" y="1575" class="mode">FT8</text>
-<text x="630" y="1575" class="report rx">+09</text>
-<text x="738" y="1575" class="report tx">+02</text>
+<text x="630" y="1575" class="report rx">-08</text>
+<text x="738" y="1575" class="report tx">-05</text>
 <rect y="1588" width="850" height="36" fill="#f4f8f8"/>
 <path d="M0 1623h850" stroke="#e1e9ea"/>
-<use href="#dxcc-281" x="8" y="1595"><title>Espagne</title></use>
-<text x="39" y="1611" class="call">EA1DS</text>
+<use href="#dxcc-269" x="8" y="1595"><title>Pologne</title></use>
+<text x="39" y="1611" class="call">SP9UH</text>
 <rect x="544" y="1594" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="204" y="1611" class="">30/12/2026</text>
-<text x="344" y="1611" class="">22:10</text>
+<text x="344" y="1611" class="">22:13</text>
 <text x="468" y="1611" class="">60m</text>
 <text x="548" y="1611" class="mode">FT8</text>
-<text x="630" y="1611" class="report rx">-07</text>
-<text x="738" y="1611" class="report tx">-10</text>
+<text x="630" y="1611" class="report rx">+09</text>
+<text x="738" y="1611" class="report tx">+02</text>
 <rect y="1624" width="850" height="36" fill="#fff"/>
 <path d="M0 1659h850" stroke="#e1e9ea"/>
-<use href="#dxcc-223" x="8" y="1631"><title>Angleterre</title></use>
-<text x="39" y="1647" class="call">M0NXD</text>
+<use href="#dxcc-281" x="8" y="1631"><title>Espagne</title></use>
+<text x="39" y="1647" class="call">EA1DS</text>
 <rect x="544" y="1630" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="204" y="1647" class="">30/12/2026</text>
-<text x="344" y="1647" class="">21:57</text>
+<text x="344" y="1647" class="">22:10</text>
 <text x="468" y="1647" class="">60m</text>
 <text x="548" y="1647" class="mode">FT8</text>
-<text x="630" y="1647" class="report rx">-03</text>
-<text x="738" y="1647" class="report tx">-06</text>
+<text x="630" y="1647" class="report rx">-07</text>
+<text x="738" y="1647" class="report tx">-10</text>
 <rect y="1660" width="850" height="36" fill="#f4f8f8"/>
 <path d="M0 1695h850" stroke="#e1e9ea"/>
-<use href="#dxcc-225" x="8" y="1667"><title>Sardaigne</title></use>
-<text x="39" y="1683" class="call">IS0QLX</text>
+<use href="#dxcc-223" x="8" y="1667"><title>Angleterre</title></use>
+<text x="39" y="1683" class="call">M0NXD</text>
 <rect x="544" y="1666" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="204" y="1683" class="">30/12/2026</text>
-<text x="344" y="1683" class="">21:56</text>
+<text x="344" y="1683" class="">21:57</text>
 <text x="468" y="1683" class="">60m</text>
 <text x="548" y="1683" class="mode">FT8</text>
-<text x="630" y="1683" class="report rx">-06</text>
-<text x="738" y="1683" class="report tx">-09</text>
+<text x="630" y="1683" class="report rx">-03</text>
+<text x="738" y="1683" class="report tx">-06</text>
 <rect y="1696" width="850" height="36" fill="#fff"/>
 <path d="M0 1731h850" stroke="#e1e9ea"/>
-<use href="#dxcc-146" x="8" y="1703"><title>Lituanie</title></use>
-<text x="39" y="1719" class="call">LY7Z</text>
+<use href="#dxcc-225" x="8" y="1703"><title>Sardaigne</title></use>
+<text x="39" y="1719" class="call">IS0QLX</text>
 <rect x="544" y="1702" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="204" y="1719" class="">30/12/2026</text>
-<text x="344" y="1719" class="">21:54</text>
+<text x="344" y="1719" class="">21:56</text>
 <text x="468" y="1719" class="">60m</text>
 <text x="548" y="1719" class="mode">FT8</text>
-<text x="630" y="1719" class="report rx">+12</text>
-<text x="738" y="1719" class="report tx">-02</text>
+<text x="630" y="1719" class="report rx">-06</text>
+<text x="738" y="1719" class="report tx">-09</text>
 <rect y="1732" width="850" height="36" fill="#f4f8f8"/>
 <path d="M0 1767h850" stroke="#e1e9ea"/>
-<use href="#dxcc-236" x="8" y="1739"><title>Grèce</title></use>
-<text x="39" y="1755" class="call">SV1DVZ</text>
+<use href="#dxcc-146" x="8" y="1739"><title>Lituanie</title></use>
+<text x="39" y="1755" class="call">LY7Z</text>
 <rect x="544" y="1738" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="204" y="1755" class="">30/12/2026</text>
-<text x="344" y="1755" class="">21:53</text>
+<text x="344" y="1755" class="">21:54</text>
 <text x="468" y="1755" class="">60m</text>
 <text x="548" y="1755" class="mode">FT8</text>
-<text x="630" y="1755" class="report rx">-12</text>
-<text x="738" y="1755" class="report tx">-05</text>
+<text x="630" y="1755" class="report rx">+12</text>
+<text x="738" y="1755" class="report tx">-02</text>
 <rect y="1768" width="850" height="36" fill="#fff"/>
 <path d="M0 1803h850" stroke="#e1e9ea"/>
-<use href="#dxcc-269" x="8" y="1775"><title>Pologne</title></use>
-<text x="39" y="1791" class="call">SP5CTY</text>
+<use href="#dxcc-236" x="8" y="1775"><title>Grèce</title></use>
+<text x="39" y="1791" class="call">SV1DVZ</text>
 <rect x="544" y="1774" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="204" y="1791" class="">30/12/2026</text>
-<text x="344" y="1791" class="">21:50</text>
+<text x="344" y="1791" class="">21:53</text>
 <text x="468" y="1791" class="">60m</text>
 <text x="548" y="1791" class="mode">FT8</text>
-<text x="630" y="1791" class="report rx">+04</text>
-<text x="738" y="1791" class="report tx">-07</text>
+<text x="630" y="1791" class="report rx">-12</text>
+<text x="738" y="1791" class="report tx">-05</text>
 <rect y="1804" width="850" height="36" fill="#f4f8f8"/>
 <path d="M0 1839h850" stroke="#e1e9ea"/>
-<use href="#dxcc-105" x="8" y="1811"><title>Baie de Guantanamo</title></use>
-<text x="39" y="1827" class="call">KG4W</text>
+<use href="#dxcc-269" x="8" y="1811"><title>Pologne</title></use>
+<text x="39" y="1827" class="call">SP5CTY</text>
 <rect x="544" y="1810" width="50" height="23" rx="5" fill="#e4f1ed"/>
 <text x="204" y="1827" class="">30/12/2026</text>
-<text x="344" y="1827" class="">21:43</text>
+<text x="344" y="1827" class="">21:50</text>
 <text x="468" y="1827" class="">60m</text>
 <text x="548" y="1827" class="mode">FT8</text>
-<text x="630" y="1827" class="report rx">-03</text>
-<text x="738" y="1827" class="report tx">-06</text>
+<text x="630" y="1827" class="report rx">+04</text>
+<text x="738" y="1827" class="report tx">-07</text>
 </svg>
